@@ -84698,3 +84698,10 @@ Call log:
 2026-11-29T22:42:55.235482+00:00  ERROR    https://www.gse.harvard.edu/ideas/news  Remote end closed connection without response
 2026-11-29T22:42:55.235482+00:00  BLOCKED  https://www.war.gov/News/releases/
 2026-11-29T22:42:55.235482+00:00  BLOCKED  https://www.hhs.gov/press-room/index.html
+2026-11-29T23:20:19.847729+00:00  FLAPPED  https://www.sec.gov/edgar/browse/?CIK=1082621
+2026-11-29T23:25:25.331712+00:00  ERROR    https://forklightning.substack.com/  headless render failed: Page.goto: Timeout 35000ms exceeded.
+Call log:
+  - navigating to "
+2026-11-29T23:31:04.030877+00:00  FLAPPED  https://www.ed.gov/about/news/press-release
+2026-11-29T23:31:04.030877+00:00  FLAPPED  https://www.sec.gov/edgar/browse/?CIK=1082621
+2026-11-29T23:36:12.083335+00:00  CHANGED  https://www.courtlistener.com/?q=&type=r&order_by=score%20desc&party_name=Harvard&court=ca1%20mad  by=hugo.chiasson  ch=directmessage  via=DM->hugo.chiasson
