@@ -272,14 +272,6 @@
     "interval": 60
   },
   {
-    "url": "https://www.courtlistener.com/docket/72275604/united-states-v-president-and-fellows-of-harvard-college-harvard/?order_by=desc",
-    "channel": "D0ADUS7P2Q4",
-    "channel_name": "directmessage",
-    "added_by": "hugo.chiasson",
-    "added_by_id": "U0ADP6M5ZCN",
-    "interval": 5
-  },
-  {
     "url": "https://academicpositions.harvard.edu/postings/search?utf8=%E2%9C%93&query=&query_v0_posted_at_date=day&388%5B%5D=10&commit=Search",
     "channel": "D0ADMSVCGP7",
     "channel_name": "directmessage",
