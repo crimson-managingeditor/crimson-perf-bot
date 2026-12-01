@@ -921,5 +921,13 @@
     "added_by": "megan.blonigen",
     "added_by_id": "U0AD9QLRK0F",
     "interval": 5
+  },
+  {
+    "url": "https://hls.harvard.edu/clinics/clinical-registration-center/clinical-information-for-f-1-status-j-d-students/",
+    "channel": "D0ADNQUELMC",
+    "channel_name": "directmessage",
+    "added_by": "uy.pham",
+    "added_by_id": "U0AEK5NN76C",
+    "interval": 120
   }
 ]
