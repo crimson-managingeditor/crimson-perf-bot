@@ -86588,3 +86588,12 @@ Call log:
 2026-12-01T04:13:31.928978+00:00  CHANGED  https://thecrimson.com  by=matteo.diaz  ch=matteo-internal  via=DM->matteo.diaz
 2026-12-01T04:13:31.928978+00:00  CHANGED  https://thecrimson.com  by=matteo.diaz  ch=directmessage  via=DM->matteo.diaz
 2026-12-01T04:13:31.928978+00:00  CHANGED  https://www.thecrimson.com/  by=megan.blonigen  ch=directmessage  via=DM->megan.blonigen
+2026-12-01T04:45:39.302525+00:00  FLAPPED  https://www.ed.gov/about/news/press-release
+2026-12-01T04:50:45.059018+00:00  FLAPPED  https://www.sec.gov/edgar/browse/?CIK=1082621
+2026-12-01T05:00:52.843107+00:00  BLOCKED  https://dso.college.harvard.edu/office-culture-community/about-culture-community
+2026-12-01T05:00:52.843107+00:00  BLOCKED  https://titleix.college.harvard.edu/resources
+2026-12-01T05:00:52.843107+00:00  FLAPPED  https://www.sec.gov/edgar/browse/?CIK=1082621
+2026-12-01T05:06:11.392847+00:00  ERROR    https://www.gse.harvard.edu/ideas/news  Remote end closed connection without response
+2026-12-01T05:06:11.392847+00:00  BLOCKED  https://www.war.gov/News/releases/
+2026-12-01T05:06:11.392847+00:00  FLAPPED  https://www.ed.gov/about/news/press-release
+2026-12-01T05:06:11.392847+00:00  BLOCKED  https://www.hhs.gov/press-room/index.html
