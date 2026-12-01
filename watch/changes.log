@@ -87446,3 +87446,18 @@ Call log:
 2026-12-01T16:28:02.853586+00:00  STALE    https://news.google.com/rss/search?q=harvard%20AND%20debate&hl=en-US&gl=US&ceid=US:en  (no just-published item; only older items resurfaced)
 2026-12-01T16:28:02.853586+00:00  STALE    https://news.google.com/rss/search?q=Harvard%20AND%20Republican%20Club&hl=en-US&gl=US&ceid=US:en  (no just-published item; only older items resurfaced)
 2026-12-01T16:28:02.853586+00:00  STALE    https://news.google.com/rss/search?q=Harvard%20AND%20Debate&hl=en-US&gl=US&ceid=US:en  (no just-published item; only older items resurfaced)
+2026-12-01T16:34:01.155276+00:00  CHANGED  https://www.cambridgema.gov/departments/transportation/news  by=shawn.boehmer  ch=directmessage  via=DM->shawn.boehmer
+2026-12-01T16:34:01.155276+00:00  CHANGED  https://www.cambridgema.gov/news  by=shawn.boehmer  ch=directmessage  via=DM->shawn.boehmer
+2026-12-01T16:34:01.155276+00:00  FLAPPED  https://www.sec.gov/edgar/browse/?CIK=1082621
+2026-12-01T16:39:09.117119+00:00  CHANGED  https://hls.harvard.edu/today/  by=sierra.pape  ch=directmessage  via=DM->sierra.pape
+2026-12-01T16:39:09.117119+00:00  BLOCKED  https://dso.college.harvard.edu/office-culture-community/about-harvard-foundation
+2026-12-01T16:39:09.117119+00:00  ERROR    https://gsas.harvard.edu/programs/life-sciences  headless render failed: Page.goto: Timeout 35000ms exceeded.
+Call log:
+  - navigating to "
+2026-12-01T16:39:09.117119+00:00  BLOCKED  https://hilt.harvard.edu/2026-conference-resources
+2026-12-01T16:39:09.117119+00:00  BLOCKED  https://finance.harvard.edu/annual-report
+2026-12-01T16:39:09.117119+00:00  FLAPPED  https://www.sec.gov/edgar/browse/?CIK=10826215m
+2026-12-01T16:45:12.880707+00:00  ERROR    https://www.gse.harvard.edu/ideas/news  Remote end closed connection without response
+2026-12-01T16:45:12.880707+00:00  FLAPPED  https://www.sec.gov/edgar/browse/?CIK=1082621
+2026-12-01T16:50:18.425828+00:00  FLAPPED  https://www.ed.gov/about/news/press-release
+2026-12-01T16:55:23.592149+00:00  FLAPPED  https://www.sec.gov/edgar/browse/?CIK=1082621
