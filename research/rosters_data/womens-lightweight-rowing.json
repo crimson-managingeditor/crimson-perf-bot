@@ -1,5 +1,13 @@
 [
  {
+  "name": "Kayla Acuna",
+  "jersey": "",
+  "class": "Fy",
+  "pos": "",
+  "hometown": "Los Angeles, Calif.",
+  "highschool": "Westridge School"
+ },
+ {
   "name": "Maia Andjelkovic",
   "jersey": "",
   "class": "Fy",
@@ -104,6 +112,14 @@
   "highschool": "Maria Regina High School"
  },
  {
+  "name": "Ellie Keum",
+  "jersey": "",
+  "class": "Fy",
+  "pos": "",
+  "hometown": "Englewood Cliffs, N.J.",
+  "highschool": "The Hotchkiss School"
+ },
+ {
   "name": "Lauren Kim",
   "jersey": "",
   "class": "Sr.",
@@ -150,6 +166,14 @@
   "pos": "",
   "hometown": "Aarhus, Denmark",
   "highschool": "Marselisborg Gymnasium"
+ },
+ {
+  "name": "Lillian Peck",
+  "jersey": "",
+  "class": "Fy",
+  "pos": "",
+  "hometown": "Brewster, Mass.",
+  "highschool": "Nauset Regional High School"
  },
  {
   "name": "Jamie Reidy",
@@ -206,6 +230,14 @@
   "pos": "",
   "hometown": "Saint Petersburg, Fla.",
   "highschool": "Berkeley Preparatory School"
+ },
+ {
+  "name": "Hanah Youn",
+  "jersey": "",
+  "class": "Fy",
+  "pos": "",
+  "hometown": "Roslyn. N.Y.",
+  "highschool": "Roslyn High School"
  },
  {
   "name": "Melissa Yuan",
