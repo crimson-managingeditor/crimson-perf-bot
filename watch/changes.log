@@ -89096,3 +89096,16 @@ Call log:
 2026-12-02T17:29:46.844807+00:00  STALE    https://news.google.com/rss/search?q=Harvard%20AND%20Republican%20Club&hl=en-US&gl=US&ceid=US:en  (no just-published item; only older items resurfaced)
 2026-12-02T17:29:46.844807+00:00  STALE    https://news.google.com/rss/search?q=Harvard%20AND%20Debate&hl=en-US&gl=US&ceid=US:en  (no just-published item; only older items resurfaced)
 2026-12-02T17:29:46.844807+00:00  FLAPPED  https://www.sec.gov/edgar/browse/?CIK=1082621
+2026-12-02T17:31:38.635324+00:00  ERROR    https://www.gse.harvard.edu/ideas/news  Remote end closed connection without response
+2026-12-02T17:41:40.951888+00:00  BLOCKED  https://dso.college.harvard.edu/office-culture-community/about-harvard-foundation
+2026-12-02T17:41:40.951888+00:00  CHANGED  https://www.justice.gov/opa/pr/justice-department-launches-investigation-determine-whether-harvards-china-based-financial  by=alexa.schmitt  ch=directmessage  via=DM->alexa.schmitt
+2026-12-02T17:41:40.951888+00:00  ERROR    https://jobs.smartrecruiters.com/HarvardUniversity/3743990015090276  The read operation timed out
+2026-12-02T17:41:40.951888+00:00  BLOCKED  https://hilt.harvard.edu/2026-conference-resources
+2026-12-02T17:41:40.951888+00:00  BLOCKED  https://finance.harvard.edu/annual-report1m
+2026-12-02T17:41:40.951888+00:00  BLOCKED  https://finance.harvard.edu/annual-report
+2026-12-02T17:41:40.951888+00:00  CHANGED  https://careers.harvard.edu/jobs?options=296&page=1  by=theresabartelme  ch=directmessage  via=DM->theresabartelme
+2026-12-02T17:41:40.951888+00:00  FLAPPED  https://www.sec.gov/edgar/browse/?CIK=10826215m
+2026-12-02T17:41:40.951888+00:00  FLAPPED  https://www.sec.gov/edgar/browse/?CIK=1082621
+2026-12-02T17:52:22.099472+00:00  FLAPPED  https://www.ed.gov/about/news/press-release
+2026-12-02T17:52:22.099472+00:00  FLAPPED  https://www.sec.gov/edgar/browse/?CIK=1082621
+2026-12-02T17:57:28.575222+00:00  CHANGED  https://www.cambridgema.gov/news  by=shawn.boehmer  ch=directmessage  via=DM->shawn.boehmer
