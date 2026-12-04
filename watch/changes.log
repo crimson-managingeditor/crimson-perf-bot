@@ -92450,3 +92450,35 @@ Call log:
 2026-12-04T20:53:33.123384+00:00  BLOCKED  https://finance.harvard.edu/annual-report
 2026-12-04T20:53:33.123384+00:00  FLAPPED  https://www.sec.gov/edgar/browse/?CIK=10826215m
 2026-12-04T20:59:07.400247+00:00  FLAPPED  https://www.sec.gov/edgar/browse/?CIK=1082621
+2026-12-04T21:32:19.722772+00:00  FLAPPED  https://www.sec.gov/edgar/browse/?CIK=1082621
+2026-12-04T21:37:24.342274+00:00  FLAPPED  https://www.ed.gov/about/news/press-release
+2026-12-04T21:37:24.342274+00:00  CHANGED  https://news.google.com/rss/search?q=harvard&hl=en-US&gl=US&ceid=US:en  by=dhruv.patel  ch=directmessage  via=DM->dhruv.patel
+2026-12-04T21:37:24.342274+00:00  STALE    https://news.google.com/rss/search?q=Harvard%20Management%20Company&hl=en-US&gl=US&ceid=US:en  (no just-published item; only older items resurfaced)
+2026-12-04T21:37:24.342274+00:00  CHANGED  https://news.google.com/rss/search?q=Harvard&hl=en-US&gl=US&ceid=US:en  by=megan.blonigen  ch=directmessage  via=DM->megan.blonigen
+2026-12-04T21:37:24.342274+00:00  STALE    https://news.google.com/rss/search?q=Sanjeev%20Daga&hl=en-US&gl=US&ceid=US:en  (no just-published item; only older items resurfaced)
+2026-12-04T21:37:24.342274+00:00  STALE    https://news.google.com/rss/search?q=Tricia%20Glynn&hl=en-US&gl=US&ceid=US:en  (no just-published item; only older items resurfaced)
+2026-12-04T21:37:24.342274+00:00  STALE    https://news.google.com/rss/search?q=*Mart%C3%ADn%20Escobari*&hl=en-US&gl=US&ceid=US:en  (no just-published item; only older items resurfaced)
+2026-12-04T21:37:24.342274+00:00  STALE    https://news.google.com/rss/search?q=Paul%20Finnegan&hl=en-US&gl=US&ceid=US:en  (no just-published item; only older items resurfaced)
+2026-12-04T21:37:24.342274+00:00  STALE    https://news.google.com/rss/search?q=*Raymond%20McGuire*&hl=en-US&gl=US&ceid=US:en  (no just-published item; only older items resurfaced)
+2026-12-04T21:37:24.342274+00:00  STALE    https://news.google.com/rss/search?q=Joshua%20Friedman&hl=en-US&gl=US&ceid=US:en  (no just-published item; only older items resurfaced)
+2026-12-04T21:37:24.342274+00:00  CHANGED  https://news.google.com/rss/search?q=Harvard%20investment&hl=en-US&gl=US&ceid=US:en  by=megan.blonigen  ch=directmessage  via=DM->megan.blonigen
+2026-12-04T21:37:24.342274+00:00  STALE    https://news.google.com/rss/search?q=Harvard%20Singapore&hl=en-US&gl=US&ceid=US:en  (no just-published item; only older items resurfaced)
+2026-12-04T21:37:24.342274+00:00  STALE    https://news.google.com/rss/search?q=marcus%20loveland&hl=en-US&gl=US&ceid=US:en  (no just-published item; only older items resurfaced)
+2026-12-04T21:37:24.342274+00:00  STALE    https://news.google.com/rss/search?q=harvard%20AND%20student%20organizations&hl=en-US&gl=US&ceid=US:en  (no just-published item; only older items resurfaced)
+2026-12-04T21:37:24.342274+00:00  STALE    https://news.google.com/rss/search?q=harvard%20AND%20hazing&hl=en-US&gl=US&ceid=US:en  (no just-published item; only older items resurfaced)
+2026-12-04T21:37:24.342274+00:00  STALE    https://news.google.com/rss/search?q=harvard%20AND%20hillel&hl=en-US&gl=US&ceid=US:en  (no just-published item; only older items resurfaced)
+2026-12-04T21:37:24.342274+00:00  STALE    https://news.google.com/rss/search?q=harvard%20AND%20chabad&hl=en-US&gl=US&ceid=US:en  (no just-published item; only older items resurfaced)
+2026-12-04T21:37:24.342274+00:00  STALE    https://news.google.com/rss/search?q=harvard%20AND%20debate&hl=en-US&gl=US&ceid=US:en  (no just-published item; only older items resurfaced)
+2026-12-04T21:37:24.342274+00:00  STALE    https://news.google.com/rss/search?q=Harvard%20AND%20Student%20Organizations&hl=en-US&gl=US&ceid=US:en  (no just-published item; only older items resurfaced)
+2026-12-04T21:37:24.342274+00:00  STALE    https://news.google.com/rss/search?q=Harvard%20AND%20Salient&hl=en-US&gl=US&ceid=US:en  (no just-published item; only older items resurfaced)
+2026-12-04T21:37:24.342274+00:00  STALE    https://news.google.com/rss/search?q=Harvard%20AND%20Debate&hl=en-US&gl=US&ceid=US:en  (no just-published item; only older items resurfaced)
+2026-12-04T21:42:32.135692+00:00  FLAPPED  https://www.sec.gov/edgar/browse/?CIK=1082621
+2026-12-04T21:47:36.536126+00:00  CHANGED  https://hls.harvard.edu/academics/curriculum/2026-2027-course-and-schedule-updates/  by=uy.pham  ch=directmessage  via=DM->uy.pham
+2026-12-04T21:47:36.536126+00:00  BLOCKED  https://www.war.gov/News/releases/
+2026-12-04T21:47:36.536126+00:00  BLOCKED  https://www.hhs.gov/press-room/index.html
+2026-12-04T21:52:44.513069+00:00  CHANGED  https://hls.harvard.edu/today/  by=sierra.pape  ch=directmessage  via=DM->sierra.pape
+2026-12-04T21:52:44.513069+00:00  BLOCKED  https://dso.college.harvard.edu/office-culture-community/about-harvard-foundation
+2026-12-04T21:52:44.513069+00:00  BLOCKED  https://hilt.harvard.edu/2026-conference-resources
+2026-12-04T21:52:44.513069+00:00  BLOCKED  https://finance.harvard.edu/annual-report
+2026-12-04T21:52:44.513069+00:00  FLAPPED  https://www.sec.gov/edgar/browse/?CIK=10826215m
+2026-12-04T21:52:44.513069+00:00  FLAPPED  https://www.sec.gov/edgar/browse/?CIK=1082621
