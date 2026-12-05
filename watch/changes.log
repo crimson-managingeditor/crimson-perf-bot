@@ -93055,3 +93055,12 @@ Call log:
 2026-12-05T07:51:39.637167+00:00  FLAPPED  https://www.sec.gov/edgar/browse/?CIK=1082621
 2026-12-05T07:56:45.955206+00:00  BLOCKED  https://www.war.gov/News/releases/
 2026-12-05T07:56:45.955206+00:00  BLOCKED  https://www.hhs.gov/press-room/index.html
+2026-12-05T08:29:20.253623+00:00  ERROR    https://gsas.harvard.edu/programs/life-sciences  headless render failed: Page.goto: Timeout 35000ms exceeded.
+Call log:
+  - navigating to "
+2026-12-05T08:34:57.747059+00:00  FLAPPED  https://www.sec.gov/edgar/browse/?CIK=1082621
+2026-12-05T08:40:01.682527+00:00  ERROR    https://gsas.harvard.edu/programs/life-sciences  headless render failed: Page.goto: Timeout 35000ms exceeded.
+Call log:
+  - navigating to "
+2026-12-05T08:45:38.842625+00:00  FLAPPED  https://www.ed.gov/about/news/press-release
+2026-12-05T08:45:38.842625+00:00  FLAPPED  https://www.sec.gov/edgar/browse/?CIK=1082621
