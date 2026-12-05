@@ -93834,3 +93834,6 @@ Call log:
 2026-12-05T22:14:17.151556+00:00  BLOCKED  https://hilt.harvard.edu/2026-conference-resources
 2026-12-05T22:14:17.151556+00:00  BLOCKED  https://finance.harvard.edu/annual-report
 2026-12-05T22:14:17.151556+00:00  FLAPPED  https://www.sec.gov/edgar/browse/?CIK=10826215m
+2026-12-05T22:51:36.015162+00:00  FLAPPED  https://www.ed.gov/about/news/press-release
+2026-12-05T22:56:46.541414+00:00  CHANGED  https://harvardlawrecord.com/  by=uy.pham  ch=directmessage  via=DM->uy.pham
+2026-12-05T23:01:49.009593+00:00  FLAPPED  https://www.sec.gov/edgar/browse/?CIK=1082621
