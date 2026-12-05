@@ -93249,3 +93249,29 @@ Call log:
 2026-12-05T13:16:57.438182+00:00  FLAPPED  https://www.ed.gov/about/news/press-release
 2026-12-05T13:22:48.362331+00:00  ERROR    https://www.gse.harvard.edu/ideas/news  Remote end closed connection without response
 2026-12-05T13:22:48.362331+00:00  FLAPPED  https://www.sec.gov/edgar/browse/?CIK=1082621
+2026-12-05T13:31:08.954427+00:00  FLAPPED  https://news.google.com/rss/search?q=harvard&hl=en-US&gl=US&ceid=US:en
+2026-12-05T13:31:08.954427+00:00  FLAPPED  https://news.google.com/rss/search?q=Harvard&hl=en-US&gl=US&ceid=US:en
+2026-12-05T13:31:08.954427+00:00  STALE    https://news.google.com/rss/search?q=Rick%20Slocum&hl=en-US&gl=US&ceid=US:en  (no just-published item; only older items resurfaced)
+2026-12-05T13:31:08.954427+00:00  FLAPPED  https://news.google.com/rss/search?q=Tim%20Barakett&hl=en-US&gl=US&ceid=US:en
+2026-12-05T13:31:08.954427+00:00  STALE    https://news.google.com/rss/search?q=*Robert%20Jain*&hl=en-US&gl=US&ceid=US:en  (no just-published item; only older items resurfaced)
+2026-12-05T13:31:08.954427+00:00  STALE    https://news.google.com/rss/search?q=*Ritu%20Kalra*&hl=en-US&gl=US&ceid=US:en  (no just-published item; only older items resurfaced)
+2026-12-05T13:31:08.954427+00:00  STALE    https://news.google.com/rss/search?q=*Raymond%20McGuire*&hl=en-US&gl=US&ceid=US:en  (no just-published item; only older items resurfaced)
+2026-12-05T13:31:08.954427+00:00  STALE    https://news.google.com/rss/search?q=Harvard%20Singapore&hl=en-US&gl=US&ceid=US:en  (no just-published item; only older items resurfaced)
+2026-12-05T13:31:08.954427+00:00  FLAPPED  https://news.google.com/rss/search?q=marcus%20loveland&hl=en-US&gl=US&ceid=US:en
+2026-12-05T13:31:08.954427+00:00  FLAPPED  https://news.google.com/rss/search?q=harvard%20AND%20salient&hl=en-US&gl=US&ceid=US:en
+2026-12-05T13:31:08.954427+00:00  FLAPPED  https://news.google.com/rss/search?q=harvard%20AND%20hazing&hl=en-US&gl=US&ceid=US:en
+2026-12-05T13:31:08.954427+00:00  FLAPPED  https://news.google.com/rss/search?q=harvard%20AND%20chabad&hl=en-US&gl=US&ceid=US:en
+2026-12-05T13:31:08.954427+00:00  FLAPPED  https://news.google.com/rss/search?q=harvard%20AND%20debate&hl=en-US&gl=US&ceid=US:en
+2026-12-05T13:31:08.954427+00:00  FLAPPED  https://news.google.com/rss/search?q=Harvard%20AND%20Salient&hl=en-US&gl=US&ceid=US:en
+2026-12-05T13:31:08.954427+00:00  FLAPPED  https://news.google.com/rss/search?q=Harvard%20AND%20Debate&hl=en-US&gl=US&ceid=US:en
+2026-12-05T13:36:37.275903+00:00  FLAPPED  https://www.ed.gov/about/news/press-release
+2026-12-05T13:36:37.275903+00:00  FLAPPED  https://www.sec.gov/edgar/browse/?CIK=1082621
+2026-12-05T13:41:44.281901+00:00  ERROR    https://gsas.harvard.edu/programs/life-sciences  headless render failed: Page.goto: Timeout 35000ms exceeded.
+Call log:
+  - navigating to "
+2026-12-05T13:47:21.843972+00:00  FLAPPED  https://www.sec.gov/edgar/browse/?CIK=1082621
+2026-12-05T13:52:26.330630+00:00  ERROR    https://gsas.harvard.edu/programs/life-sciences  headless render failed: Page.goto: Timeout 35000ms exceeded.
+Call log:
+  - navigating to "
+2026-12-05T13:58:04.420826+00:00  FLAPPED  https://www.ed.gov/about/news/press-release
+2026-12-05T13:58:04.420826+00:00  FLAPPED  https://www.sec.gov/edgar/browse/?CIK=1082621
