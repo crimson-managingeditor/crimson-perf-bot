@@ -93188,3 +93188,20 @@ Call log:
 2026-12-05T12:17:05.221121+00:00  FLAPPED  https://www.ed.gov/about/news/press-release
 2026-12-05T12:22:10.360941+00:00  ERROR    https://www.gse.harvard.edu/ideas/news  Remote end closed connection without response
 2026-12-05T12:22:10.360941+00:00  FLAPPED  https://www.sec.gov/edgar/browse/?CIK=1082621
+2026-12-05T12:31:01.397743+00:00  CHANGED  https://news.google.com/rss/search?q=harvard&hl=en-US&gl=US&ceid=US:en  by=dhruv.patel  ch=directmessage  via=DM->dhruv.patel
+2026-12-05T12:31:01.397743+00:00  STALE    https://news.google.com/rss/search?q=Tricia%20Glynn&hl=en-US&gl=US&ceid=US:en  (no just-published item; only older items resurfaced)
+2026-12-05T12:31:01.397743+00:00  STALE    https://news.google.com/rss/search?q=Mary%20Erdoes&hl=en-US&gl=US&ceid=US:en  (no just-published item; only older items resurfaced)
+2026-12-05T12:31:01.397743+00:00  STALE    https://news.google.com/rss/search?q=*Robert%20Jain*&hl=en-US&gl=US&ceid=US:en  (no just-published item; only older items resurfaced)
+2026-12-05T12:31:01.397743+00:00  STALE    https://news.google.com/rss/search?q=*Ritu%20Kalra*&hl=en-US&gl=US&ceid=US:en  (no just-published item; only older items resurfaced)
+2026-12-05T12:31:01.397743+00:00  STALE    https://news.google.com/rss/search?q=*600%20Atlantic%20Avenue%20Boston*&hl=en-US&gl=US&ceid=US:en  (no just-published item; only older items resurfaced)
+2026-12-05T12:31:01.397743+00:00  STALE    https://news.google.com/rss/search?q=marcus%20loveland&hl=en-US&gl=US&ceid=US:en  (no just-published item; only older items resurfaced)
+2026-12-05T12:31:01.397743+00:00  STALE    https://news.google.com/rss/search?q=harvard%20AND%20student%20organizations&hl=en-US&gl=US&ceid=US:en  (no just-published item; only older items resurfaced)
+2026-12-05T12:31:01.397743+00:00  STALE    https://news.google.com/rss/search?q=harvard%20AND%20salient&hl=en-US&gl=US&ceid=US:en  (no just-published item; only older items resurfaced)
+2026-12-05T12:31:01.397743+00:00  STALE    https://news.google.com/rss/search?q=harvard%20AND%20hazing&hl=en-US&gl=US&ceid=US:en  (no just-published item; only older items resurfaced)
+2026-12-05T12:31:01.397743+00:00  STALE    https://news.google.com/rss/search?q=harvard%20AND%20debate&hl=en-US&gl=US&ceid=US:en  (no just-published item; only older items resurfaced)
+2026-12-05T12:31:01.397743+00:00  STALE    https://news.google.com/rss/search?q=Harvard%20AND%20Salient&hl=en-US&gl=US&ceid=US:en  (no just-published item; only older items resurfaced)
+2026-12-05T12:31:01.397743+00:00  FLAPPED  https://www.sec.gov/edgar/browse/?CIK=1082621
+2026-12-05T12:36:10.751504+00:00  FLAPPED  https://www.ed.gov/about/news/press-release
+2026-12-05T12:41:14.963274+00:00  FLAPPED  https://www.sec.gov/edgar/browse/?CIK=1082621
+2026-12-05T12:51:21.516979+00:00  FLAPPED  https://www.sec.gov/edgar/browse/?CIK=1082621
+2026-12-05T12:56:25.481630+00:00  FLAPPED  https://www.ed.gov/about/news/press-release
