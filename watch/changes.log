@@ -93132,3 +93132,13 @@ Call log:
 2026-12-05T10:30:59.790813+00:00  STALE    https://news.google.com/rss/search?q=Harvard%20AND%20Republican%20Club&hl=en-US&gl=US&ceid=US:en  (no just-published item; only older items resurfaced)
 2026-12-05T10:30:59.790813+00:00  STALE    https://news.google.com/rss/search?q=Harvard%20AND%20Debate&hl=en-US&gl=US&ceid=US:en  (no just-published item; only older items resurfaced)
 2026-12-05T10:30:59.790813+00:00  FLAPPED  https://www.sec.gov/edgar/browse/?CIK=1082621
+2026-12-05T11:14:46.122683+00:00  ERROR    https://gsas.harvard.edu/programs/life-sciences  headless render failed: Page.goto: Timeout 35000ms exceeded.
+Call log:
+  - navigating to "
+2026-12-05T11:14:46.122683+00:00  FLAPPED  https://www.ed.gov/about/news/press-release
+2026-12-05T11:14:46.122683+00:00  FLAPPED  https://www.sec.gov/edgar/browse/?CIK=1082621
+2026-12-05T11:20:45.308642+00:00  ERROR    https://www.gse.harvard.edu/ideas/news  Remote end closed connection without response
+2026-12-05T11:25:47.065715+00:00  FLAPPED  https://www.sec.gov/edgar/browse/?CIK=1082621
+2026-12-05T11:31:05.288969+00:00  ERROR    https://gsas.harvard.edu/programs/life-sciences  headless render failed: Page.goto: Timeout 35000ms exceeded.
+Call log:
+  - navigating to "
