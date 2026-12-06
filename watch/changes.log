@@ -94494,3 +94494,17 @@ Call log:
 2026-12-06T10:33:25.317403+00:00  STALE    https://news.google.com/rss/search?q=Harvard%20AND%20Debate&hl=en-US&gl=US&ceid=US:en  (no just-published item; only older items resurfaced)
 2026-12-06T10:39:05.953304+00:00  FLAPPED  https://www.ed.gov/about/news/press-release
 2026-12-06T10:39:05.953304+00:00  ERROR    https://www.courtlistener.com/?q=&type=r&order_by=score%20desc&party_name=Harvard&court=ca1%20mad  The read operation timed out
+2026-12-06T11:12:11.479774+00:00  FLAPPED  https://www.ed.gov/about/news/press-release
+2026-12-06T11:12:11.479774+00:00  CHANGED  https://www.courtlistener.com/?q=&type=r&order_by=score%20desc&party_name=Harvard&court=ca1%20mad  by=hugo.chiasson  ch=directmessage  via=DM->hugo.chiasson
+2026-12-06T11:17:16.455990+00:00  FLAPPED  https://www.ed.gov/about/news/press-release
+2026-12-06T11:22:21.309032+00:00  BLOCKED  https://dso.college.harvard.edu/office-culture-community/about-harvard-foundation
+2026-12-06T11:22:21.309032+00:00  BLOCKED  https://www.war.gov/News/releases/
+2026-12-06T11:22:21.309032+00:00  FLAPPED  https://www.ed.gov/about/news/press-release
+2026-12-06T11:22:21.309032+00:00  BLOCKED  https://www.hhs.gov/press-room/index.html
+2026-12-06T11:22:21.309032+00:00  BLOCKED  https://hilt.harvard.edu/2026-conference-resources
+2026-12-06T11:22:21.309032+00:00  BLOCKED  https://finance.harvard.edu/annual-report
+2026-12-06T11:22:21.309032+00:00  FLAPPED  https://www.sec.gov/edgar/browse/?CIK=10826215m
+2026-12-06T11:27:33.491141+00:00  FLAPPED  https://www.ed.gov/about/news/press-release
+2026-12-06T11:27:33.491141+00:00  ERROR    https://www.courtlistener.com/?q=&type=r&order_by=score%20desc&party_name=Harvard&court=ca1%20mad  The read operation timed out
+2026-12-06T11:33:01.413837+00:00  ERROR    https://www.gse.harvard.edu/ideas/news  Remote end closed connection without response
+2026-12-06T11:33:01.413837+00:00  FLAPPED  https://www.ed.gov/about/news/press-release
