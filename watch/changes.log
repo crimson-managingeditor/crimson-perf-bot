@@ -94420,3 +94420,12 @@ Call log:
 2026-12-06T07:51:35.522124+00:00  FLAPPED  https://www.sec.gov/edgar/browse/?CIK=1082621
 2026-12-06T07:56:45.063068+00:00  FLAPPED  https://www.ed.gov/about/news/press-release
 2026-12-06T07:56:45.063068+00:00  CHANGED  https://www.courtlistener.com/?q=&type=r&order_by=score%20desc&party_name=Harvard&court=ca1%20mad  by=hugo.chiasson  ch=directmessage  via=DM->hugo.chiasson
+2026-12-06T08:30:11.350885+00:00  FLAPPED  https://www.ed.gov/about/news/press-release
+2026-12-06T08:35:18.475281+00:00  ERROR    https://www.gse.harvard.edu/ideas/news  Remote end closed connection without response
+2026-12-06T08:35:18.475281+00:00  FLAPPED  https://www.ed.gov/about/news/press-release
+2026-12-06T08:35:18.475281+00:00  CHANGED  https://www.courtlistener.com/?q=&type=r&order_by=score%20desc&party_name=Harvard&court=ca1%20mad  by=hugo.chiasson  ch=directmessage  via=DM->hugo.chiasson
+2026-12-06T08:40:25.092594+00:00  FLAPPED  https://www.ed.gov/about/news/press-release
+2026-12-06T08:45:30.813070+00:00  FLAPPED  https://www.ed.gov/about/news/press-release
+2026-12-06T08:45:30.813070+00:00  CHANGED  https://www.courtlistener.com/?q=&type=r&order_by=score%20desc&party_name=Harvard&court=ca1%20mad  by=hugo.chiasson  ch=directmessage  via=DM->hugo.chiasson
+2026-12-06T08:50:36.659591+00:00  FLAPPED  https://www.ed.gov/about/news/press-release
+2026-12-06T08:50:36.659591+00:00  FLAPPED  https://www.sec.gov/edgar/browse/?CIK=1082621
