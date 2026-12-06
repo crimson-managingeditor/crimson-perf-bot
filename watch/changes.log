@@ -94646,3 +94646,31 @@ Call log:
 2026-12-06T13:51:58.861828+00:00  FLAPPED  https://www.ed.gov/about/news/press-release
 2026-12-06T13:51:58.861828+00:00  FLAPPED  https://www.sec.gov/edgar/browse/?CIK=1082621
 2026-12-06T13:57:05.699491+00:00  FLAPPED  https://www.ed.gov/about/news/press-release
+2026-12-06T14:01:08.260360+00:00  FLAPPED  https://www.ed.gov/about/news/press-release
+2026-12-06T14:06:12.429371+00:00  FLAPPED  https://www.ed.gov/about/news/press-release
+2026-12-06T14:11:16.507839+00:00  FLAPPED  https://www.ed.gov/about/news/press-release
+2026-12-06T14:11:16.507839+00:00  CHANGED  https://news.google.com/rss/search?q=harvard&hl=en-US&gl=US&ceid=US:en  by=dhruv.patel  ch=directmessage  via=DM->dhruv.patel
+2026-12-06T14:11:16.507839+00:00  STALE    https://news.google.com/rss/search?q=Harvard%20Management%20Company&hl=en-US&gl=US&ceid=US:en  (no just-published item; only older items resurfaced)
+2026-12-06T14:11:16.507839+00:00  CHANGED  https://news.google.com/rss/search?q=Harvard&hl=en-US&gl=US&ceid=US:en  by=megan.blonigen  ch=directmessage  via=DM->megan.blonigen
+2026-12-06T14:11:16.507839+00:00  STALE    https://news.google.com/rss/search?q=Sanjeev%20Daga&hl=en-US&gl=US&ceid=US:en  (no just-published item; only older items resurfaced)
+2026-12-06T14:11:16.507839+00:00  STALE    https://news.google.com/rss/search?q=Tim%20Barakett&hl=en-US&gl=US&ceid=US:en  (no just-published item; only older items resurfaced)
+2026-12-06T14:11:16.507839+00:00  STALE    https://news.google.com/rss/search?q=Patrick%20Healy&hl=en-US&gl=US&ceid=US:en  (no just-published item; only older items resurfaced)
+2026-12-06T14:11:16.507839+00:00  STALE    https://news.google.com/rss/search?q=Paul%20Finnegan&hl=en-US&gl=US&ceid=US:en  (no just-published item; only older items resurfaced)
+2026-12-06T14:11:16.507839+00:00  STALE    https://news.google.com/rss/search?q=Harvard%20investment&hl=en-US&gl=US&ceid=US:en  (no just-published item; only older items resurfaced)
+2026-12-06T14:11:16.507839+00:00  STALE    https://news.google.com/rss/search?q=John%20Shue&hl=en-US&gl=US&ceid=US:en  (no just-published item; only older items resurfaced)
+2026-12-06T14:11:16.507839+00:00  CHANGED  https://www.courtlistener.com/?q=&type=r&order_by=score%20desc&party_name=Harvard&court=ca1%20mad  by=hugo.chiasson  ch=directmessage  via=DM->hugo.chiasson
+2026-12-06T14:11:16.507839+00:00  STALE    https://news.google.com/rss/search?q=harvard%20AND%20hillel&hl=en-US&gl=US&ceid=US:en  (no just-published item; only older items resurfaced)
+2026-12-06T14:11:16.507839+00:00  STALE    https://news.google.com/rss/search?q=Harvard%20AND%20Student%20Organizations&hl=en-US&gl=US&ceid=US:en  (no just-published item; only older items resurfaced)
+2026-12-06T14:11:16.507839+00:00  STALE    https://news.google.com/rss/search?q=Harvard%20AND%20Salient&hl=en-US&gl=US&ceid=US:en  (no just-published item; only older items resurfaced)
+2026-12-06T14:11:16.507839+00:00  STALE    https://news.google.com/rss/search?q=Harvard%20AND%20Republican%20Club&hl=en-US&gl=US&ceid=US:en  (no just-published item; only older items resurfaced)
+2026-12-06T14:11:16.507839+00:00  STALE    https://news.google.com/rss/search?q=Harvard%20AND%20Debate&hl=en-US&gl=US&ceid=US:en  (no just-published item; only older items resurfaced)
+2026-12-06T14:16:34.252002+00:00  FLAPPED  https://www.ed.gov/about/news/press-release
+2026-12-06T14:21:38.083513+00:00  BLOCKED  https://dso.college.harvard.edu/office-culture-community/about-harvard-foundation
+2026-12-06T14:21:38.083513+00:00  BLOCKED  https://www.war.gov/News/releases/
+2026-12-06T14:21:38.083513+00:00  FLAPPED  https://www.ed.gov/about/news/press-release
+2026-12-06T14:21:38.083513+00:00  BLOCKED  https://www.hhs.gov/press-room/index.html
+2026-12-06T14:21:38.083513+00:00  BLOCKED  https://hilt.harvard.edu/2026-conference-resources
+2026-12-06T14:21:38.083513+00:00  CHANGED  https://www.courtlistener.com/?q=&type=r&order_by=score%20desc&party_name=Harvard&court=ca1%20mad  by=hugo.chiasson  ch=directmessage  via=DM->hugo.chiasson
+2026-12-06T14:21:38.083513+00:00  BLOCKED  https://finance.harvard.edu/annual-report
+2026-12-06T14:21:38.083513+00:00  FLAPPED  https://www.sec.gov/edgar/browse/?CIK=10826215m
+2026-12-06T14:27:04.337374+00:00  FLAPPED  https://www.ed.gov/about/news/press-release
