@@ -94325,3 +94325,30 @@ Call log:
 2026-12-06T06:21:33.086869+00:00  BLOCKED  https://finance.harvard.edu/annual-report
 2026-12-06T06:21:33.086869+00:00  FLAPPED  https://www.sec.gov/edgar/browse/?CIK=10826215m
 2026-12-06T06:26:48.156106+00:00  FLAPPED  https://www.ed.gov/about/news/press-release
+2026-12-06T06:31:12.031158+00:00  FLAPPED  https://www.ed.gov/about/news/press-release
+2026-12-06T06:36:18.341133+00:00  ERROR    https://www.gse.harvard.edu/ideas/news  Remote end closed connection without response
+2026-12-06T06:36:18.341133+00:00  FLAPPED  https://www.ed.gov/about/news/press-release
+2026-12-06T06:41:22.668040+00:00  FLAPPED  https://www.ed.gov/about/news/press-release
+2026-12-06T06:46:36.600150+00:00  FLAPPED  https://www.ed.gov/about/news/press-release
+2026-12-06T06:46:36.600150+00:00  CHANGED  https://news.google.com/rss/search?q=harvard&hl=en-US&gl=US&ceid=US:en  by=dhruv.patel  ch=directmessage  via=DM->dhruv.patel
+2026-12-06T06:46:36.600150+00:00  STALE    https://news.google.com/rss/search?q=Harvard%20Management%20Company&hl=en-US&gl=US&ceid=US:en  (no just-published item; only older items resurfaced)
+2026-12-06T06:46:36.600150+00:00  CHANGED  https://news.google.com/rss/search?q=Harvard&hl=en-US&gl=US&ceid=US:en  by=megan.blonigen  ch=directmessage  via=DM->megan.blonigen
+2026-12-06T06:46:36.600150+00:00  STALE    https://news.google.com/rss/search?q=N.P.%20Narvekar&hl=en-US&gl=US&ceid=US:en  (no just-published item; only older items resurfaced)
+2026-12-06T06:46:36.600150+00:00  STALE    https://news.google.com/rss/search?q=Rick%20Slocum&hl=en-US&gl=US&ceid=US:en  (no just-published item; only older items resurfaced)
+2026-12-06T06:46:36.600150+00:00  STALE    https://news.google.com/rss/search?q=Patrick%20Healy&hl=en-US&gl=US&ceid=US:en  (no just-published item; only older items resurfaced)
+2026-12-06T06:46:36.600150+00:00  STALE    https://news.google.com/rss/search?q=*Raymond%20McGuire*&hl=en-US&gl=US&ceid=US:en  (no just-published item; only older items resurfaced)
+2026-12-06T06:46:36.600150+00:00  STALE    https://news.google.com/rss/search?q=Joshua%20Friedman&hl=en-US&gl=US&ceid=US:en  (no just-published item; only older items resurfaced)
+2026-12-06T06:46:36.600150+00:00  STALE    https://news.google.com/rss/search?q=Harvard%20investment&hl=en-US&gl=US&ceid=US:en  (no just-published item; only older items resurfaced)
+2026-12-06T06:46:36.600150+00:00  STALE    https://news.google.com/rss/search?q=Harvard%20Singapore&hl=en-US&gl=US&ceid=US:en  (no just-published item; only older items resurfaced)
+2026-12-06T06:46:36.600150+00:00  STALE    https://news.google.com/rss/search?q=HMC%20San%20Francisco&hl=en-US&gl=US&ceid=US:en  (no just-published item; only older items resurfaced)
+2026-12-06T06:46:36.600150+00:00  STALE    https://news.google.com/rss/search?q=John%20Shue&hl=en-US&gl=US&ceid=US:en  (no just-published item; only older items resurfaced)
+2026-12-06T06:46:36.600150+00:00  STALE    https://news.google.com/rss/search?q=marcus%20loveland&hl=en-US&gl=US&ceid=US:en  (no just-published item; only older items resurfaced)
+2026-12-06T06:46:36.600150+00:00  STALE    https://news.google.com/rss/search?q=harvard%20AND%20hazing&hl=en-US&gl=US&ceid=US:en  (no just-published item; only older items resurfaced)
+2026-12-06T06:46:36.600150+00:00  STALE    https://news.google.com/rss/search?q=harvard%20AND%20debate&hl=en-US&gl=US&ceid=US:en  (no just-published item; only older items resurfaced)
+2026-12-06T06:46:36.600150+00:00  STALE    https://news.google.com/rss/search?q=Harvard%20AND%20Student%20Organizations&hl=en-US&gl=US&ceid=US:en  (no just-published item; only older items resurfaced)
+2026-12-06T06:46:36.600150+00:00  STALE    https://news.google.com/rss/search?q=Harvard%20AND%20Salient&hl=en-US&gl=US&ceid=US:en  (no just-published item; only older items resurfaced)
+2026-12-06T06:46:36.600150+00:00  STALE    https://news.google.com/rss/search?q=Harvard%20AND%20Debate&hl=en-US&gl=US&ceid=US:en  (no just-published item; only older items resurfaced)
+2026-12-06T06:51:44.003696+00:00  FLAPPED  https://www.ed.gov/about/news/press-release
+2026-12-06T06:51:44.003696+00:00  CHANGED  https://www.courtlistener.com/?q=&type=r&order_by=score%20desc&party_name=Harvard&court=ca1%20mad  by=hugo.chiasson  ch=directmessage  via=DM->hugo.chiasson
+2026-12-06T06:51:44.003696+00:00  FLAPPED  https://www.sec.gov/edgar/browse/?CIK=1082621
+2026-12-06T06:56:56.092016+00:00  FLAPPED  https://www.ed.gov/about/news/press-release
