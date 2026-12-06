@@ -93874,3 +93874,25 @@ Call log:
 2026-12-05T23:44:47.121721+00:00  ERROR    https://news.google.com/rss/search?q=Harvard%20AND%20Debate&hl=en-US&gl=US&ceid=US:en  HTTP Error 503: Service Unavailable
 2026-12-05T23:44:47.121721+00:00  ERROR    https://www.sec.gov/edgar/browse/?CIK=1082621  HTTP Error 403: Forbidden
 2026-12-05T23:55:02.839856+00:00  FLAPPED  https://www.ed.gov/about/news/press-release
+2026-12-06T00:06:02.525978+00:00  CHANGED  https://www.courtlistener.com/?q=&type=r&order_by=score%20desc&party_name=Harvard&court=ca1%20mad  by=hugo.chiasson  ch=directmessage  via=DM->hugo.chiasson
+2026-12-06T00:16:08.707710+00:00  FLAPPED  https://www.ed.gov/about/news/press-release
+2026-12-06T00:16:08.707710+00:00  STALE    https://news.google.com/rss/search?q=Rick%20Slocum&hl=en-US&gl=US&ceid=US:en  (no just-published item; only older items resurfaced)
+2026-12-06T00:16:08.707710+00:00  STALE    https://news.google.com/rss/search?q=Tim%20Barakett&hl=en-US&gl=US&ceid=US:en  (no just-published item; only older items resurfaced)
+2026-12-06T00:16:08.707710+00:00  STALE    https://news.google.com/rss/search?q=Tricia%20Glynn&hl=en-US&gl=US&ceid=US:en  (no just-published item; only older items resurfaced)
+2026-12-06T00:16:08.707710+00:00  STALE    https://news.google.com/rss/search?q=*Robert%20Jain*&hl=en-US&gl=US&ceid=US:en  (no just-published item; only older items resurfaced)
+2026-12-06T00:16:08.707710+00:00  STALE    https://news.google.com/rss/search?q=*Raymond%20McGuire*&hl=en-US&gl=US&ceid=US:en  (no just-published item; only older items resurfaced)
+2026-12-06T00:16:08.707710+00:00  STALE    https://news.google.com/rss/search?q=Joshua%20Friedman&hl=en-US&gl=US&ceid=US:en  (no just-published item; only older items resurfaced)
+2026-12-06T00:16:08.707710+00:00  STALE    https://news.google.com/rss/search?q=Harvard%20Singapore&hl=en-US&gl=US&ceid=US:en  (no just-published item; only older items resurfaced)
+2026-12-06T00:16:08.707710+00:00  STALE    https://news.google.com/rss/search?q=John%20Shue&hl=en-US&gl=US&ceid=US:en  (no just-published item; only older items resurfaced)
+2026-12-06T00:16:08.707710+00:00  STALE    https://news.google.com/rss/search?q=marcus%20loveland&hl=en-US&gl=US&ceid=US:en  (no just-published item; only older items resurfaced)
+2026-12-06T00:16:08.707710+00:00  ERROR    https://www.courtlistener.com/?q=&type=r&order_by=score%20desc&party_name=Harvard&court=ca1%20mad  The read operation timed out
+2026-12-06T00:16:08.707710+00:00  STALE    https://news.google.com/rss/search?q=harvard%20AND%20hazing&hl=en-US&gl=US&ceid=US:en  (no just-published item; only older items resurfaced)
+2026-12-06T00:16:08.707710+00:00  STALE    https://news.google.com/rss/search?q=harvard%20AND%20hillel&hl=en-US&gl=US&ceid=US:en  (no just-published item; only older items resurfaced)
+2026-12-06T00:16:08.707710+00:00  STALE    https://news.google.com/rss/search?q=Harvard%20AND%20Student%20Organizations&hl=en-US&gl=US&ceid=US:en  (no just-published item; only older items resurfaced)
+2026-12-06T00:21:37.730215+00:00  BLOCKED  https://dso.college.harvard.edu/office-culture-community/about-harvard-foundation
+2026-12-06T00:21:37.730215+00:00  BLOCKED  https://www.hupd.harvard.edu/campus-hazing-transparency-report
+2026-12-06T00:21:37.730215+00:00  BLOCKED  https://www.war.gov/News/releases/
+2026-12-06T00:21:37.730215+00:00  BLOCKED  https://www.hhs.gov/press-room/index.html
+2026-12-06T00:21:37.730215+00:00  BLOCKED  https://hilt.harvard.edu/2026-conference-resources
+2026-12-06T00:21:37.730215+00:00  BLOCKED  https://finance.harvard.edu/annual-report
+2026-12-06T00:21:37.730215+00:00  FLAPPED  https://www.sec.gov/edgar/browse/?CIK=10826215m
