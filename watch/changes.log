@@ -97832,3 +97832,33 @@ Call log:
 2026-12-08T19:22:40.648601+00:00  ERROR    https://www.courtlistener.com/?q=&type=r&order_by=score%20desc&party_name=Harvard&court=ca1%20mad  The read operation timed out
 2026-12-08T19:22:40.648601+00:00  FLAPPED  https://www.sec.gov/edgar/browse/?CIK=1082621
 2026-12-08T19:28:10.130355+00:00  FLAPPED  https://www.ed.gov/about/news/press-release
+2026-12-08T19:31:15.406799+00:00  FLAPPED  https://news.google.com/rss/search?q=harvard&hl=en-US&gl=US&ceid=US:en
+2026-12-08T19:31:15.406799+00:00  FLAPPED  https://news.google.com/rss/search?q=Harvard&hl=en-US&gl=US&ceid=US:en
+2026-12-08T19:31:15.406799+00:00  FLAPPED  https://news.google.com/rss/search?q=Alan%20Garber&hl=en-US&gl=US&ceid=US:en
+2026-12-08T19:31:15.406799+00:00  FLAPPED  https://news.google.com/rss/search?q=Patrick%20Healy&hl=en-US&gl=US&ceid=US:en
+2026-12-08T19:31:15.406799+00:00  STALE    https://news.google.com/rss/search?q=*Robert%20Jain*&hl=en-US&gl=US&ceid=US:en  (no just-published item; only older items resurfaced)
+2026-12-08T19:31:15.406799+00:00  STALE    https://news.google.com/rss/search?q=*Raymond%20McGuire*&hl=en-US&gl=US&ceid=US:en  (no just-published item; only older items resurfaced)
+2026-12-08T19:31:15.406799+00:00  STALE    https://news.google.com/rss/search?q=*600%20Atlantic%20Avenue%20Boston*&hl=en-US&gl=US&ceid=US:en  (no just-published item; only older items resurfaced)
+2026-12-08T19:31:15.406799+00:00  STALE    https://news.google.com/rss/search?q=Harvard%20investment&hl=en-US&gl=US&ceid=US:en  (no just-published item; only older items resurfaced)
+2026-12-08T19:31:15.406799+00:00  FLAPPED  https://news.google.com/rss/search?q=Harvard%20Singapore&hl=en-US&gl=US&ceid=US:en
+2026-12-08T19:31:15.406799+00:00  STALE    https://news.google.com/rss/search?q=marcus%20loveland&hl=en-US&gl=US&ceid=US:en  (no just-published item; only older items resurfaced)
+2026-12-08T19:31:15.406799+00:00  STALE    https://news.google.com/rss/search?q=harvard%20AND%20student%20organizations&hl=en-US&gl=US&ceid=US:en  (no just-published item; only older items resurfaced)
+2026-12-08T19:31:15.406799+00:00  FLAPPED  https://news.google.com/rss/search?q=harvard%20AND%20salient&hl=en-US&gl=US&ceid=US:en
+2026-12-08T19:31:15.406799+00:00  STALE    https://news.google.com/rss/search?q=harvard%20AND%20hillel&hl=en-US&gl=US&ceid=US:en  (no just-published item; only older items resurfaced)
+2026-12-08T19:31:15.406799+00:00  STALE    https://news.google.com/rss/search?q=Harvard%20AND%20Student%20Organizations&hl=en-US&gl=US&ceid=US:en  (no just-published item; only older items resurfaced)
+2026-12-08T19:36:36.362044+00:00  CHANGED  https://seas.harvard.edu/  by=stephanie.dragoi  ch=directmessage  via=DM->stephanie.dragoi
+2026-12-08T19:36:36.362044+00:00  CHANGED  https://www.justice.gov/news  by=hugo.chiasson  ch=directmessage  via=DM->hugo.chiasson
+2026-12-08T19:36:36.362044+00:00  CHANGED  https://www.courtlistener.com/?q=&type=r&order_by=score%20desc&party_name=Harvard&court=ca1%20mad  by=hugo.chiasson  ch=directmessage  via=DM->hugo.chiasson
+2026-12-08T19:41:49.590622+00:00  BLOCKED  https://dso.college.harvard.edu/office-culture-community/about-harvard-foundation
+2026-12-08T19:41:49.590622+00:00  BLOCKED  https://www.war.gov/News/releases/
+2026-12-08T19:41:49.590622+00:00  FLAPPED  https://www.ed.gov/about/news/press-release
+2026-12-08T19:41:49.590622+00:00  BLOCKED  https://www.hhs.gov/press-room/index.html
+2026-12-08T19:41:49.590622+00:00  BLOCKED  https://hilt.harvard.edu/2026-conference-resources
+2026-12-08T19:41:49.590622+00:00  BLOCKED  https://finance.harvard.edu/annual-report
+2026-12-08T19:41:49.590622+00:00  FLAPPED  https://www.sec.gov/edgar/browse/?CIK=10826215m
+2026-12-08T19:47:12.455674+00:00  CHANGED  https://www.courtlistener.com/?q=&type=r&order_by=score%20desc&party_name=Harvard&court=ca1%20mad  by=hugo.chiasson  ch=directmessage  via=DM->hugo.chiasson
+2026-12-08T19:52:33.456382+00:00  ERROR    https://forklightning.substack.com/  headless render failed: Page.goto: Timeout 35000ms exceeded.
+Call log:
+  - navigating to "
+2026-12-08T19:52:33.456382+00:00  FLAPPED  https://www.ed.gov/about/news/press-release
+2026-12-08T19:52:33.456382+00:00  ERROR    https://oira.harvard.edu/factbook/fact-book-enrollment/#enr_intl  Remote end closed connection without response
