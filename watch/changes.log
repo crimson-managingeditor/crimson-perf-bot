@@ -102237,3 +102237,10 @@ Call log:
 2026-12-11T18:58:45.586518+00:00  STALE    https://news.google.com/rss/search?q=Harvard%20AND%20Republican%20Club&hl=en-US&gl=US&ceid=US:en  (no just-published item; only older items resurfaced)
 2026-12-11T18:58:45.586518+00:00  STALE    https://news.google.com/rss/search?q=Harvard%20AND%20Debate&hl=en-US&gl=US&ceid=US:en  (no just-published item; only older items resurfaced)
 2026-12-11T19:04:00.698527+00:00  FLAPPED  https://www.ed.gov/about/news/press-release
+2026-12-11T19:37:57.463346+00:00  FLAPPED  https://www.ed.gov/about/news/press-release
+2026-12-11T19:48:11.771029+00:00  ERROR    https://gsas.harvard.edu/programs/life-sciences  headless render failed: Page.goto: Timeout 35000ms exceeded.
+Call log:
+  - navigating to "
+2026-12-11T19:48:11.771029+00:00  FLAPPED  https://www.ed.gov/about/news/press-release
+2026-12-11T19:53:51.734982+00:00  CHANGED  https://seas.harvard.edu/  by=stephanie.dragoi  ch=directmessage  via=DM->stephanie.dragoi
+2026-12-11T19:58:55.153124+00:00  FLAPPED  https://www.ed.gov/about/news/press-release
