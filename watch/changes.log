@@ -101050,3 +101050,28 @@ Call log:
 2026-12-10T23:41:25.147299+00:00  STALE    https://news.google.com/rss/search?q=Harvard%20AND%20Debate&hl=en-US&gl=US&ceid=US:en  (no just-published item; only older items resurfaced)
 2026-12-10T23:46:47.788664+00:00  FLAPPED  https://www.ed.gov/about/news/press-release
 2026-12-10T23:51:52.216809+00:00  CHANGED  https://www.courtlistener.com/?q=&type=r&order_by=score%20desc&party_name=Harvard&court=ca1%20mad  by=hugo.chiasson  ch=directmessage  via=DM->hugo.chiasson
+2026-12-11T00:26:02.194332+00:00  CHANGED  https://www.courtlistener.com/?q=&type=r&order_by=score%20desc&party_name=Harvard&court=ca1%20mad  by=hugo.chiasson  ch=directmessage  via=DM->hugo.chiasson
+2026-12-11T00:31:12.658158+00:00  BLOCKED  https://dso.college.harvard.edu/office-culture-community/about-harvard-foundation
+2026-12-11T00:31:12.658158+00:00  BLOCKED  https://www.hupd.harvard.edu/campus-hazing-transparency-report
+2026-12-11T00:31:12.658158+00:00  BLOCKED  https://www.war.gov/News/releases/
+2026-12-11T00:31:12.658158+00:00  FLAPPED  https://www.ed.gov/about/news/press-release
+2026-12-11T00:31:12.658158+00:00  BLOCKED  https://www.hhs.gov/press-room/index.html
+2026-12-11T00:31:12.658158+00:00  BLOCKED  https://hilt.harvard.edu/2026-conference-resources
+2026-12-11T00:31:12.658158+00:00  BLOCKED  https://finance.harvard.edu/annual-report
+2026-12-11T00:31:12.658158+00:00  FLAPPED  https://www.sec.gov/edgar/browse/?CIK=10826215m
+2026-12-11T00:36:27.686319+00:00  FLAPPED  https://www.sec.gov/edgar/browse/?CIK=1082621
+2026-12-11T00:41:38.536038+00:00  FLAPPED  https://www.ed.gov/about/news/press-release
+2026-12-11T00:46:43.276740+00:00  CHANGED  https://news.google.com/rss/search?q=harvard&hl=en-US&gl=US&ceid=US:en  by=dhruv.patel  ch=directmessage  via=DM->dhruv.patel
+2026-12-11T00:46:43.276740+00:00  CHANGED  https://news.google.com/rss/search?q=Harvard&hl=en-US&gl=US&ceid=US:en  by=megan.blonigen  ch=directmessage  via=DM->megan.blonigen
+2026-12-11T00:46:43.276740+00:00  STALE    https://news.google.com/rss/search?q=*Eric%20Doppstadt*&hl=en-US&gl=US&ceid=US:en  (no just-published item; only older items resurfaced)
+2026-12-11T00:46:43.276740+00:00  STALE    https://news.google.com/rss/search?q=Mary%20Erdoes&hl=en-US&gl=US&ceid=US:en  (no just-published item; only older items resurfaced)
+2026-12-11T00:46:43.276740+00:00  STALE    https://news.google.com/rss/search?q=*Mart%C3%ADn%20Escobari*&hl=en-US&gl=US&ceid=US:en  (no just-published item; only older items resurfaced)
+2026-12-11T00:46:43.276740+00:00  STALE    https://news.google.com/rss/search?q=*600%20Atlantic%20Avenue%20Boston*&hl=en-US&gl=US&ceid=US:en  (no just-published item; only older items resurfaced)
+2026-12-11T00:46:43.276740+00:00  STALE    https://news.google.com/rss/search?q=Harvard%20investment&hl=en-US&gl=US&ceid=US:en  (no just-published item; only older items resurfaced)
+2026-12-11T00:46:43.276740+00:00  STALE    https://news.google.com/rss/search?q=marcus%20loveland&hl=en-US&gl=US&ceid=US:en  (no just-published item; only older items resurfaced)
+2026-12-11T00:46:43.276740+00:00  STALE    https://news.google.com/rss/search?q=harvard%20AND%20hazing&hl=en-US&gl=US&ceid=US:en  (no just-published item; only older items resurfaced)
+2026-12-11T00:46:43.276740+00:00  STALE    https://news.google.com/rss/search?q=harvard%20AND%20chabad&hl=en-US&gl=US&ceid=US:en  (no just-published item; only older items resurfaced)
+2026-12-11T00:46:43.276740+00:00  STALE    https://news.google.com/rss/search?q=harvard%20AND%20debate&hl=en-US&gl=US&ceid=US:en  (no just-published item; only older items resurfaced)
+2026-12-11T00:46:43.276740+00:00  STALE    https://news.google.com/rss/search?q=Harvard%20AND%20Student%20Organizations&hl=en-US&gl=US&ceid=US:en  (no just-published item; only older items resurfaced)
+2026-12-11T00:46:43.276740+00:00  STALE    https://news.google.com/rss/search?q=Harvard%20AND%20Republican%20Club&hl=en-US&gl=US&ceid=US:en  (no just-published item; only older items resurfaced)
+2026-12-11T00:46:43.276740+00:00  STALE    https://news.google.com/rss/search?q=Harvard%20AND%20Debate&hl=en-US&gl=US&ceid=US:en  (no just-published item; only older items resurfaced)
