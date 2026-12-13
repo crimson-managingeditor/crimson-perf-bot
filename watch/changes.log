@@ -104243,3 +104243,9 @@ Call log:
 2026-12-13T02:56:36.656739+00:00  STALE    https://news.google.com/rss/search?q=Harvard%20AND%20Salient&hl=en-US&gl=US&ceid=US:en  (no just-published item; only older items resurfaced)
 2026-12-13T02:56:36.656739+00:00  STALE    https://news.google.com/rss/search?q=Harvard%20AND%20Republican%20Club&hl=en-US&gl=US&ceid=US:en  (no just-published item; only older items resurfaced)
 2026-12-13T02:56:36.656739+00:00  STALE    https://news.google.com/rss/search?q=Harvard%20AND%20Debate&hl=en-US&gl=US&ceid=US:en  (no just-published item; only older items resurfaced)
+2026-12-13T03:01:10.635707+00:00  FLAPPED  https://www.ed.gov/about/news/press-release
+2026-12-13T03:01:10.635707+00:00  ERROR    https://secretary.college.harvard.edu/data/  <urlopen error timed out>
+2026-12-13T03:12:07.187897+00:00  FLAPPED  https://www.ed.gov/about/news/press-release
+2026-12-13T03:12:07.187897+00:00  ERROR    https://secretary.college.harvard.edu/data/  <urlopen error timed out>
+2026-12-13T03:18:00.669284+00:00  CHANGED  https://www.courtlistener.com/?q=&type=r&order_by=score%20desc&party_name=Harvard&court=ca1%20mad  by=hugo.chiasson  ch=directmessage  via=DM->hugo.chiasson
+2026-12-13T03:23:06.008243+00:00  FLAPPED  https://www.ed.gov/about/news/press-release
