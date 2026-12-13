@@ -104398,3 +104398,14 @@ Call log:
 2026-12-13T06:11:59.736608+00:00  CHANGED  https://thecrimson.com  by=matteo.diaz  ch=directmessage  via=DM->matteo.diaz
 2026-12-13T06:11:59.736608+00:00  FLAPPED  https://www.ed.gov/about/news/press-release
 2026-12-13T06:11:59.736608+00:00  CHANGED  https://www.thecrimson.com/  by=megan.blonigen  ch=directmessage  via=DM->megan.blonigen
+2026-12-13T06:43:44.678244+00:00  CHANGED  https://www.hks.harvard.edu  by=jen.phan  ch=directmessage  via=DM->jen.phan
+2026-12-13T06:43:44.678244+00:00  BLOCKED  https://dso.college.harvard.edu/office-culture-community/about-harvard-foundation
+2026-12-13T06:43:44.678244+00:00  FLAPPED  https://www.ed.gov/about/news/press-release
+2026-12-13T06:43:44.678244+00:00  ERROR    https://secretary.college.harvard.edu/data/  Remote end closed connection without response
+2026-12-13T06:43:44.678244+00:00  BLOCKED  https://hilt.harvard.edu/2026-conference-resources
+2026-12-13T06:43:44.678244+00:00  BLOCKED  https://finance.harvard.edu/annual-report
+2026-12-13T06:48:54.148583+00:00  CHANGED  https://www.courtlistener.com/?q=&type=r&order_by=score%20desc&party_name=Harvard&court=ca1%20mad  by=hugo.chiasson  ch=directmessage  via=DM->hugo.chiasson
+2026-12-13T06:54:01.081071+00:00  ERROR    https://www.gse.harvard.edu/ideas/news  Remote end closed connection without response
+2026-12-13T06:54:01.081071+00:00  FLAPPED  https://www.ed.gov/about/news/press-release
+2026-12-13T06:59:05.810655+00:00  CHANGED  https://www.courtlistener.com/?q=&type=r&order_by=score%20desc&party_name=Harvard&court=ca1%20mad  by=hugo.chiasson  ch=directmessage  via=DM->hugo.chiasson
+2026-12-13T07:04:08.244246+00:00  FLAPPED  https://www.ed.gov/about/news/press-release
