@@ -107846,3 +107846,8 @@ Call log:
 2026-12-15T14:44:02.476097+00:00  STALE    https://news.google.com/rss/search?q=Harvard%20AND%20Salient&hl=en-US&gl=US&ceid=US:en  (no just-published item; only older items resurfaced)
 2026-12-15T14:44:02.476097+00:00  STALE    https://news.google.com/rss/search?q=Harvard%20AND%20Debate&hl=en-US&gl=US&ceid=US:en  (no just-published item; only older items resurfaced)
 2026-12-15T14:49:16.342290+00:00  CHANGED  https://seas.harvard.edu/  by=stephanie.dragoi  ch=directmessage  via=DM->stephanie.dragoi
+2026-12-15T15:22:45.487007+00:00  CHANGED  https://www.courtlistener.com/?q=&type=r&order_by=score%20desc&party_name=Harvard&court=ca1%20mad  by=hugo.chiasson  ch=directmessage  via=DM->hugo.chiasson
+2026-12-15T15:32:54.605019+00:00  ERROR    https://www.gse.harvard.edu/ideas/news  Remote end closed connection without response
+2026-12-15T15:32:54.605019+00:00  CHANGED  https://edworkforce.house.gov/news/documentquery.aspx?DocumentTypeID=1823  by=hugo.chiasson  ch=directmessage  via=DM->hugo.chiasson
+2026-12-15T15:32:54.605019+00:00  CHANGED  https://www.courtlistener.com/?q=&type=r&order_by=score%20desc&party_name=Harvard&court=ca1%20mad  by=hugo.chiasson  ch=directmessage  via=DM->hugo.chiasson
+2026-12-15T15:38:00.710227+00:00  FLAPPED  https://www.ed.gov/about/news/press-release
