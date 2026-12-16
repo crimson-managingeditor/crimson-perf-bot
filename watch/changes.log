@@ -108984,3 +108984,9 @@ Call log:
 2026-12-16T10:37:52.204625+00:00  STALE    https://news.google.com/rss/search?q=Harvard%20AND%20Republican%20Club&hl=en-US&gl=US&ceid=US:en  (no just-published item; only older items resurfaced)
 2026-12-16T10:37:52.204625+00:00  STALE    https://news.google.com/rss/search?q=Harvard%20AND%20Debate&hl=en-US&gl=US&ceid=US:en  (no just-published item; only older items resurfaced)
 2026-12-16T10:42:58.863510+00:00  FLAPPED  https://www.ed.gov/about/news/press-release
+2026-12-16T11:15:34.183500+00:00  ERROR    https://www.courtlistener.com/?q=&type=r&order_by=score%20desc&party_name=Harvard&court=ca1%20mad  The read operation timed out
+2026-12-16T11:26:02.186631+00:00  FLAPPED  https://www.ed.gov/about/news/press-release
+2026-12-16T11:26:02.186631+00:00  ERROR    https://www.courtlistener.com/?q=&type=r&order_by=score%20desc&party_name=Harvard&court=ca1%20mad  The read operation timed out
+2026-12-16T11:31:30.517587+00:00  BLOCKED  https://dso.college.harvard.edu/office-culture-community/about-harvard-foundation
+2026-12-16T11:31:30.517587+00:00  BLOCKED  https://hilt.harvard.edu/2026-conference-resources
+2026-12-16T11:31:30.517587+00:00  BLOCKED  https://finance.harvard.edu/annual-report
