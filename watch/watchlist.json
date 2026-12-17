@@ -969,5 +969,14 @@
     "added_by": "megan.blonigen",
     "added_by_id": "U0AD9QLRK0F",
     "interval": 60
+  },
+  {
+    "url": "https://news.google.com/rss/search?q=harvard%20AND%20vietnam&hl=en-US&gl=US&ceid=US:en",
+    "alert": "harvard AND vietnam",
+    "channel": "D0ADVTYRJLD",
+    "channel_name": "directmessage",
+    "added_by": "theresabartelme",
+    "added_by_id": "U0ADVTYK3JR",
+    "interval": 30
   }
 ]
