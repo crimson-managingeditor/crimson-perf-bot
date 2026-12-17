@@ -978,5 +978,13 @@
     "added_by": "theresabartelme",
     "added_by_id": "U0ADVTYK3JR",
     "interval": 30
+  },
+  {
+    "url": "https://www.cambridgema.gov/cdd/housing/housingtrust",
+    "channel": "D0ADUS7DQVA",
+    "channel_name": "directmessage",
+    "added_by": "megan.blonigen",
+    "added_by_id": "U0AD9QLRK0F",
+    "interval": 120
   }
 ]
