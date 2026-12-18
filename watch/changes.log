@@ -110924,3 +110924,8 @@ Call log:
 2026-12-18T02:05:41.699350+00:00  ERROR    https://gsas.harvard.edu/programs/life-sciences  headless render failed: Page.goto: Timeout 35000ms exceeded.
 Call log:
   - navigating to "
+2026-12-18T02:39:16.476905+00:00  BLOCKED  https://dso.college.harvard.edu/office-culture-community/about-harvard-foundation
+2026-12-18T02:39:16.476905+00:00  BLOCKED  https://hilt.harvard.edu/2026-conference-resources
+2026-12-18T02:39:16.476905+00:00  BLOCKED  https://finance.harvard.edu/annual-report
+2026-12-18T02:44:23.915899+00:00  CHANGED  https://www.courtlistener.com/?q=&type=r&order_by=score%20desc&party_name=Harvard&court=ca1%20mad  by=hugo.chiasson  ch=directmessage  via=DM->hugo.chiasson
+2026-12-18T02:49:27.610180+00:00  FLAPPED  https://www.ed.gov/about/news/press-release
