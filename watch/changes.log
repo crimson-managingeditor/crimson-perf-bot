@@ -112552,3 +112552,10 @@ Call log:
 2026-12-19T12:14:44.708132+00:00  STALE    https://news.google.com/rss/search?q=Joshua%20Friedman&hl=en-US&gl=US&ceid=US:en  (no just-published item; only older items resurfaced)
 2026-12-19T12:14:44.708132+00:00  STALE    https://news.google.com/rss/search?q=Harvard%20investment&hl=en-US&gl=US&ceid=US:en  (no just-published item; only older items resurfaced)
 2026-12-19T12:14:44.708132+00:00  STALE    https://news.google.com/rss/search?q=Harvard%20AND%20Salient&hl=en-US&gl=US&ceid=US:en  (no just-published item; only older items resurfaced)
+2026-12-19T12:53:42.187342+00:00  BLOCKED  https://www.hupd.harvard.edu/campus-hazing-transparency-report
+2026-12-19T12:53:42.187342+00:00  CHANGED  https://chinaselectcommittee.house.gov/media/press-releases  by=hugo.chiasson  ch=directmessage  via=DM->hugo.chiasson
+2026-12-19T12:53:42.187342+00:00  CHANGED  https://www.courtlistener.com/?q=&type=r&order_by=score%20desc&party_name=Harvard&court=ca1%20mad  by=hugo.chiasson  ch=directmessage  via=DM->hugo.chiasson
+2026-12-19T13:03:53.568184+00:00  BLOCKED  https://dso.college.harvard.edu/office-culture-community/about-harvard-foundation
+2026-12-19T13:03:53.568184+00:00  ERROR    https://secretary.college.harvard.edu/data/  The read operation timed out
+2026-12-19T13:03:53.568184+00:00  BLOCKED  https://hilt.harvard.edu/2026-conference-resources
+2026-12-19T13:03:53.568184+00:00  BLOCKED  https://finance.harvard.edu/annual-report
