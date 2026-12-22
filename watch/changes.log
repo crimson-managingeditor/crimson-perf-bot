@@ -115847,3 +115847,6 @@ Call log:
 2026-12-22T13:58:12.758463+00:00  CHANGED  https://ercallston.com/  by=thamini.vijeyasingam  ch=directmessage  via=DM->thamini.vijeyasingam
 2026-12-22T13:58:12.758463+00:00  ERROR    https://www.courtlistener.com/?q=&type=r&order_by=score%20desc&party_name=Harvard&court=ca1%20mad  The read operation timed out
 2026-12-22T13:58:12.758463+00:00  BLOCKED  https://finance.harvard.edu/annual-report
+2026-12-22T14:31:34.088595+00:00  FLAPPED  https://www.ed.gov/about/news/press-release
+2026-12-22T14:31:34.088595+00:00  CHANGED  https://www.courtlistener.com/?q=&type=r&order_by=score%20desc&party_name=Harvard&court=ca1%20mad  by=hugo.chiasson  ch=directmessage  via=DM->hugo.chiasson
+2026-12-22T14:41:49.938943+00:00  ERROR    https://www.courtlistener.com/?q=&type=r&order_by=score%20desc&party_name=Harvard&court=ca1%20mad  The read operation timed out
