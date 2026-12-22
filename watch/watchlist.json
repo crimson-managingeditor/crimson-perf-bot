@@ -994,5 +994,13 @@
     "added_by": "uy.pham",
     "added_by_id": "U0AEK5NN76C",
     "interval": 5
+  },
+  {
+    "url": "https://pbk.fas.harvard.edu/members",
+    "channel": "D0ADNQUELMC",
+    "channel_name": "directmessage",
+    "added_by": "uy.pham",
+    "added_by_id": "U0AEK5NN76C",
+    "interval": 120
   }
 ]
