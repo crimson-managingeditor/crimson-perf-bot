@@ -115949,3 +115949,10 @@ Call log:
 2026-12-22T17:32:06.165816+00:00  STALE    https://news.google.com/rss/search?q=Harvard%20AND%20Salient&hl=en-US&gl=US&ceid=US:en  (no just-published item; only older items resurfaced)
 2026-12-22T17:32:06.165816+00:00  STALE    https://news.google.com/rss/search?q=harvard%20AND%20vietnam&hl=en-US&gl=US&ceid=US:en  (no just-published item; only older items resurfaced)
 2026-12-22T17:32:06.165816+00:00  CHANGED  https://www.thecrimson.com/  by=uy.pham  ch=directmessage  via=DM->uy.pham
+2026-12-22T18:12:34.099525+00:00  ERROR    https://www.gse.harvard.edu/ideas/news  Remote end closed connection without response
+2026-12-22T18:12:34.099525+00:00  BLOCKED  https://finance.harvard.edu/annual-report1m
+2026-12-22T18:22:43.008998+00:00  ERROR    https://gsas.harvard.edu/programs/life-sciences  headless render failed: Page.goto: Timeout 35000ms exceeded.
+Call log:
+  - navigating to "
+2026-12-22T18:22:43.008998+00:00  ERROR    https://www.foreignfundinghighered.gov/downloads  HTTP Error 406: Unknown Error
+2026-12-22T18:22:43.008998+00:00  ERROR    https://www.foreignfundinghighered.gov/  HTTP Error 406: Unknown Error
