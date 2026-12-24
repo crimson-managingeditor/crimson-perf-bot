@@ -117745,3 +117745,5 @@ Call log:
 2026-12-24T09:01:07.375148+00:00  STALE    https://news.google.com/rss/search?q=Harvard%20AND%20Debate&hl=en-US&gl=US&ceid=US:en  (no just-published item; only older items resurfaced)
 2026-12-24T09:01:07.375148+00:00  FLAPPED  https://news.google.com/rss/search?q=harvard%20AND%20vietnam&hl=en-US&gl=US&ceid=US:en
 2026-12-24T09:06:34.455303+00:00  ERROR    https://www.harvard.edu/shareholder-responsibility-committees/60m  HTTP Error 404: Not Found
+2026-12-24T09:43:50.920391+00:00  FLAPPED  https://www.ed.gov/about/news/press-release
+2026-12-24T09:43:50.920391+00:00  CHANGED  https://www.courtlistener.com/?q=&type=r&order_by=score%20desc&party_name=Harvard&court=ca1%20mad  by=hugo.chiasson  ch=directmessage  via=DM->hugo.chiasson
