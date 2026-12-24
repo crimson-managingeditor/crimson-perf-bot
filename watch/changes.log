@@ -117695,3 +117695,27 @@ Call log:
 2026-12-24T07:19:55.946474+00:00  BLOCKED  https://www.hupd.harvard.edu/campus-hazing-transparency-report
 2026-12-24T07:19:55.946474+00:00  ERROR    https://www.justice.gov/news  HTTP Error 404: Not Found
 2026-12-24T07:19:55.946474+00:00  BLOCKED  https://pbk.fas.harvard.edu/members
+2026-12-24T07:53:31.021949+00:00  BLOCKED  https://harvardlawrecord.com/
+2026-12-24T07:58:36.560751+00:00  STALE    https://news.google.com/rss/search?q=harvard&hl=en-US&gl=US&ceid=US:en  (no just-published item; only older items resurfaced)
+2026-12-24T07:58:36.560751+00:00  STALE    https://news.google.com/rss/search?q=Harvard&hl=en-US&gl=US&ceid=US:en  (no just-published item; only older items resurfaced)
+2026-12-24T07:58:36.560751+00:00  STALE    https://news.google.com/rss/search?q=N.P.%20Narvekar&hl=en-US&gl=US&ceid=US:en  (no just-published item; only older items resurfaced)
+2026-12-24T07:58:36.560751+00:00  STALE    https://news.google.com/rss/search?q=Alan%20Garber&hl=en-US&gl=US&ceid=US:en  (no just-published item; only older items resurfaced)
+2026-12-24T07:58:36.560751+00:00  STALE    https://news.google.com/rss/search?q=*Robert%20Jain*&hl=en-US&gl=US&ceid=US:en  (no just-published item; only older items resurfaced)
+2026-12-24T07:58:36.560751+00:00  STALE    https://news.google.com/rss/search?q=*Ritu%20Kalra*&hl=en-US&gl=US&ceid=US:en  (no just-published item; only older items resurfaced)
+2026-12-24T07:58:36.560751+00:00  STALE    https://news.google.com/rss/search?q=Harvard%20investment&hl=en-US&gl=US&ceid=US:en  (no just-published item; only older items resurfaced)
+2026-12-24T07:58:36.560751+00:00  STALE    https://news.google.com/rss/search?q=Harvard%20Singapore&hl=en-US&gl=US&ceid=US:en  (no just-published item; only older items resurfaced)
+2026-12-24T07:58:36.560751+00:00  STALE    https://news.google.com/rss/search?q=HMC%20San%20Francisco&hl=en-US&gl=US&ceid=US:en  (no just-published item; only older items resurfaced)
+2026-12-24T07:58:36.560751+00:00  STALE    https://news.google.com/rss/search?q=John%20Shue&hl=en-US&gl=US&ceid=US:en  (no just-published item; only older items resurfaced)
+2026-12-24T07:58:36.560751+00:00  STALE    https://news.google.com/rss/search?q=marcus%20loveland&hl=en-US&gl=US&ceid=US:en  (no just-published item; only older items resurfaced)
+2026-12-24T07:58:36.560751+00:00  STALE    https://news.google.com/rss/search?q=harvard%20AND%20student%20organizations&hl=en-US&gl=US&ceid=US:en  (no just-published item; only older items resurfaced)
+2026-12-24T07:58:36.560751+00:00  STALE    https://news.google.com/rss/search?q=harvard%20AND%20hillel&hl=en-US&gl=US&ceid=US:en  (no just-published item; only older items resurfaced)
+2026-12-24T07:58:36.560751+00:00  STALE    https://news.google.com/rss/search?q=harvard%20AND%20debate&hl=en-US&gl=US&ceid=US:en  (no just-published item; only older items resurfaced)
+2026-12-24T07:58:36.560751+00:00  STALE    https://news.google.com/rss/search?q=Harvard%20AND%20Student%20Organizations&hl=en-US&gl=US&ceid=US:en  (no just-published item; only older items resurfaced)
+2026-12-24T07:58:36.560751+00:00  STALE    https://news.google.com/rss/search?q=Harvard%20AND%20Debate&hl=en-US&gl=US&ceid=US:en  (no just-published item; only older items resurfaced)
+2026-12-24T08:03:40.484537+00:00  BLOCKED  https://harvardlawrecord.com/
+2026-12-24T08:08:44.293708+00:00  BLOCKED  https://dso.college.harvard.edu/office-culture-community/about-harvard-foundation
+2026-12-24T08:08:44.293708+00:00  BLOCKED  https://hilt.harvard.edu/2026-conference-resources
+2026-12-24T08:08:44.293708+00:00  CHANGED  https://ercallston.com/  by=thamini.vijeyasingam  ch=directmessage  via=DM->thamini.vijeyasingam
+2026-12-24T08:08:44.293708+00:00  CHANGED  https://www.courtlistener.com/?q=&type=r&order_by=score%20desc&party_name=Harvard&court=ca1%20mad  by=hugo.chiasson  ch=directmessage  via=DM->hugo.chiasson
+2026-12-24T08:08:44.293708+00:00  BLOCKED  https://finance.harvard.edu/annual-report
+2026-12-24T08:13:51.676874+00:00  ERROR    https://www.gse.harvard.edu/ideas/news  Remote end closed connection without response
