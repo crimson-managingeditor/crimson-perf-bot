@@ -118070,3 +118070,14 @@ Call log:
 2026-12-24T15:39:28.080533+00:00  STALE    https://news.google.com/rss/search?q=Harvard%20AND%20Debate&hl=en-US&gl=US&ceid=US:en  (no just-published item; only older items resurfaced)
 2026-12-24T15:39:28.080533+00:00  STALE    https://news.google.com/rss/search?q=harvard%20AND%20vietnam&hl=en-US&gl=US&ceid=US:en  (no just-published item; only older items resurfaced)
 2026-12-24T15:44:33.350469+00:00  CHANGED  https://www.courtlistener.com/?q=&type=r&order_by=score%20desc&party_name=Harvard&court=ca1%20mad  by=hugo.chiasson  ch=directmessage  via=DM->hugo.chiasson
+2026-12-24T16:12:20.273884+00:00  CHANGED  https://hls.harvard.edu/today/  by=sierra.pape  ch=directmessage  via=DM->sierra.pape
+2026-12-24T16:12:20.273884+00:00  BLOCKED  https://dso.college.harvard.edu/office-culture-community/about-harvard-foundation
+2026-12-24T16:12:20.273884+00:00  BLOCKED  https://hilt.harvard.edu/2026-conference-resources
+2026-12-24T16:12:20.273884+00:00  BLOCKED  https://finance.harvard.edu/annual-report
+2026-12-24T16:22:34.758791+00:00  ERROR    https://gsas.harvard.edu/programs/life-sciences  headless render failed: Page.goto: Timeout 35000ms exceeded.
+Call log:
+  - navigating to "
+2026-12-24T16:28:13.336844+00:00  ERROR    https://www.justice.gov/news  HTTP Error 404: Not Found
+2026-12-24T16:38:18.998412+00:00  ERROR    https://www.gse.harvard.edu/ideas/news  Remote end closed connection without response
+2026-12-24T16:38:18.998412+00:00  FLAPPED  https://www.ed.gov/about/news/press-release
+2026-12-24T16:38:18.998412+00:00  CHANGED  https://www.courtlistener.com/?q=&type=r&order_by=score%20desc&party_name=Harvard&court=ca1%20mad  by=hugo.chiasson  ch=directmessage  via=DM->hugo.chiasson
