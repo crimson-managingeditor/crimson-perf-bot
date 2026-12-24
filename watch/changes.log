@@ -117687,3 +117687,11 @@ Call log:
 2026-12-24T06:22:33.320880+00:00  STALE    https://news.google.com/rss/search?q=Harvard%20AND%20Republican%20Club&hl=en-US&gl=US&ceid=US:en  (no just-published item; only older items resurfaced)
 2026-12-24T06:22:33.320880+00:00  STALE    https://news.google.com/rss/search?q=Harvard%20AND%20Debate&hl=en-US&gl=US&ceid=US:en  (no just-published item; only older items resurfaced)
 2026-12-24T06:22:33.320880+00:00  STALE    https://news.google.com/rss/search?q=harvard%20AND%20vietnam&hl=en-US&gl=US&ceid=US:en  (no just-published item; only older items resurfaced)
+2026-12-24T07:09:40.780282+00:00  BLOCKED  https://dso.college.harvard.edu/office-culture-community/about-harvard-foundation
+2026-12-24T07:09:40.780282+00:00  BLOCKED  https://hilt.harvard.edu/2026-conference-resources
+2026-12-24T07:09:40.780282+00:00  BLOCKED  https://finance.harvard.edu/annual-report
+2026-12-24T07:14:52.085499+00:00  ERROR    https://www.gse.harvard.edu/ideas/news  Remote end closed connection without response
+2026-12-24T07:14:52.085499+00:00  CHANGED  https://www.courtlistener.com/?q=&type=r&order_by=score%20desc&party_name=Harvard&court=ca1%20mad  by=hugo.chiasson  ch=directmessage  via=DM->hugo.chiasson
+2026-12-24T07:19:55.946474+00:00  BLOCKED  https://www.hupd.harvard.edu/campus-hazing-transparency-report
+2026-12-24T07:19:55.946474+00:00  ERROR    https://www.justice.gov/news  HTTP Error 404: Not Found
+2026-12-24T07:19:55.946474+00:00  BLOCKED  https://pbk.fas.harvard.edu/members
