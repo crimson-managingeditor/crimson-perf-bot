@@ -118893,3 +118893,14 @@ Call log:
 2026-12-25T07:39:30.105353+00:00  STALE    https://news.google.com/rss/search?q=Harvard%20AND%20Salient&hl=en-US&gl=US&ceid=US:en  (no just-published item; only older items resurfaced)
 2026-12-25T07:39:30.105353+00:00  STALE    https://news.google.com/rss/search?q=Harvard%20AND%20Republican%20Club&hl=en-US&gl=US&ceid=US:en  (no just-published item; only older items resurfaced)
 2026-12-25T07:39:30.105353+00:00  STALE    https://news.google.com/rss/search?q=harvard%20AND%20vietnam&hl=en-US&gl=US&ceid=US:en  (no just-published item; only older items resurfaced)
+2026-12-25T08:18:27.713200+00:00  ERROR    https://www.gse.harvard.edu/ideas/news  Remote end closed connection without response
+2026-12-25T08:18:27.713200+00:00  BLOCKED  https://dso.college.harvard.edu/office-culture-community/about-harvard-foundation
+2026-12-25T08:18:27.713200+00:00  BLOCKED  https://hilt.harvard.edu/2026-conference-resources
+2026-12-25T08:18:27.713200+00:00  BLOCKED  https://finance.harvard.edu/annual-report
+2026-12-25T08:23:39.499001+00:00  CHANGED  https://www.courtlistener.com/?q=&type=r&order_by=score%20desc&party_name=Harvard&court=ca1%20mad  by=hugo.chiasson  ch=directmessage  via=DM->hugo.chiasson
+2026-12-25T08:28:42.979132+00:00  FLAPPED  https://www.ed.gov/about/news/press-release
+2026-12-25T08:33:49.177167+00:00  ERROR    https://forklightning.substack.com/  headless render failed: Page.goto: Timeout 35000ms exceeded.
+Call log:
+  - navigating to "
+2026-12-25T08:33:49.177167+00:00  ERROR    https://www.justice.gov/news  HTTP Error 404: Not Found
+2026-12-25T08:33:49.177167+00:00  CHANGED  https://www.courtlistener.com/?q=&type=r&order_by=score%20desc&party_name=Harvard&court=ca1%20mad  by=hugo.chiasson  ch=directmessage  via=DM->hugo.chiasson
