@@ -120210,3 +120210,13 @@ Call log:
 2026-12-26T15:07:58.080740+00:00  STALE    https://news.google.com/rss/search?q=harvard%20AND%20chabad&hl=en-US&gl=US&ceid=US:en  (no just-published item; only older items resurfaced)
 2026-12-26T15:07:58.080740+00:00  STALE    https://news.google.com/rss/search?q=harvard%20AND%20debate&hl=en-US&gl=US&ceid=US:en  (no just-published item; only older items resurfaced)
 2026-12-26T15:07:58.080740+00:00  STALE    https://news.google.com/rss/search?q=Harvard%20AND%20Debate&hl=en-US&gl=US&ceid=US:en  (no just-published item; only older items resurfaced)
+2026-12-26T15:40:14.095135+00:00  ERROR    https://www.gse.harvard.edu/ideas/news  Remote end closed connection without response
+2026-12-26T15:40:14.095135+00:00  BLOCKED  https://dso.college.harvard.edu/office-culture-community/about-harvard-foundation
+2026-12-26T15:40:14.095135+00:00  ERROR    https://gsas.harvard.edu/programs/life-sciences  headless render failed: Page.goto: Timeout 35000ms exceeded.
+Call log:
+  - navigating to "
+2026-12-26T15:40:14.095135+00:00  ERROR    https://www.justice.gov/news  HTTP Error 404: Not Found
+2026-12-26T15:40:14.095135+00:00  BLOCKED  https://hilt.harvard.edu/2026-conference-resources
+2026-12-26T15:40:14.095135+00:00  CHANGED  https://ercallston.com/  by=thamini.vijeyasingam  ch=directmessage  via=DM->thamini.vijeyasingam
+2026-12-26T15:40:14.095135+00:00  BLOCKED  https://finance.harvard.edu/annual-report
+2026-12-26T15:56:05.562240+00:00  FLAPPED  https://www.ed.gov/about/news/press-release
