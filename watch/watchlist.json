@@ -1018,5 +1018,13 @@
     "added_by": "elise.spenner",
     "added_by_id": "U0ADP6LL39C",
     "interval": 60
+  },
+  {
+    "url": "https://futureofharvardsquare.org",
+    "channel": "D0ADNQUELMC",
+    "channel_name": "directmessage",
+    "added_by": "uy.pham",
+    "added_by_id": "U0AEK5NN76C",
+    "interval": 120
   }
 ]
