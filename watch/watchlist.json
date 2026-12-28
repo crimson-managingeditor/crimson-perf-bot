@@ -1084,5 +1084,14 @@
     "added_by": "alexa.schmitt",
     "added_by_id": "U0ADME2L7HB",
     "interval": 60
+  },
+  {
+    "url": "https://news.google.com/rss/search?q=Harvard%20AI&hl=en-US&gl=US&ceid=US:en",
+    "alert": "Harvard AI",
+    "channel": "D0AD9DF0WT1",
+    "channel_name": "directmessage",
+    "added_by": "alexa.schmitt",
+    "added_by_id": "U0ADME2L7HB",
+    "interval": 30
   }
 ]
