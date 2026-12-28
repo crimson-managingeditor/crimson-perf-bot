@@ -121559,3 +121559,5 @@ Call log:
 2026-12-28T00:13:59.417320+00:00  ERROR    https://secretary.college.harvard.edu/data/  The read operation timed out
 2026-12-28T00:13:59.417320+00:00  BLOCKED  https://hilt.harvard.edu/2026-conference-resources
 2026-12-28T00:13:59.417320+00:00  BLOCKED  https://finance.harvard.edu/annual-report
+2026-12-28T00:52:05.297001+00:00  ERROR    https://www.gse.harvard.edu/ideas/news  Remote end closed connection without response
+2026-12-28T00:52:05.297001+00:00  FLAPPED  https://www.ed.gov/about/news/press-release
