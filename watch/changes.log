@@ -121905,3 +121905,13 @@ Call log:
 2026-12-28T09:39:07.402787+00:00  ERROR    https://forklightning.substack.com/  headless render failed: Page.goto: Timeout 35000ms exceeded.
 Call log:
   - navigating to "
+2026-12-28T10:12:55.322588+00:00  BLOCKED  https://dso.college.harvard.edu/office-culture-community/about-harvard-foundation
+2026-12-28T10:12:55.322588+00:00  ERROR    https://gsas.harvard.edu/programs/life-sciences  headless render failed: Page.goto: Timeout 35000ms exceeded.
+Call log:
+  - navigating to "
+2026-12-28T10:12:55.322588+00:00  ERROR    https://www.justice.gov/news  HTTP Error 404: Not Found
+2026-12-28T10:12:55.322588+00:00  BLOCKED  https://hilt.harvard.edu/2026-conference-resources
+2026-12-28T10:12:55.322588+00:00  CHANGED  https://ercallston.com/  by=thamini.vijeyasingam  ch=directmessage  via=DM->thamini.vijeyasingam
+2026-12-28T10:12:55.322588+00:00  BLOCKED  https://finance.harvard.edu/annual-report
+2026-12-28T10:18:54.239755+00:00  CHANGED  https://www.courtlistener.com/?q=&type=r&order_by=score%20desc&party_name=Harvard&court=ca1%20mad  by=hugo.chiasson  ch=directmessage  via=DM->hugo.chiasson
+2026-12-28T10:29:10.859001+00:00  FLAPPED  https://www.ed.gov/about/news/press-release
