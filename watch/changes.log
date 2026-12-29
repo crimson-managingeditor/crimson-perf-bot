@@ -122877,3 +122877,13 @@ Call log:
 2026-12-29T05:27:08.405220+00:00  STALE    https://news.google.com/rss/search?q=Harvard%20AND%20Republican%20Club&hl=en-US&gl=US&ceid=US:en  (no just-published item; only older items resurfaced)
 2026-12-29T05:27:08.405220+00:00  STALE    https://news.google.com/rss/search?q=Harvard%20AND%20Debate&hl=en-US&gl=US&ceid=US:en  (no just-published item; only older items resurfaced)
 2026-12-29T05:27:08.405220+00:00  STALE    https://news.google.com/rss/search?q=harvard%20AND%20vietnam&hl=en-US&gl=US&ceid=US:en  (no just-published item; only older items resurfaced)
+2026-12-29T05:31:15.768118+00:00  BLOCKED  https://dso.college.harvard.edu/office-culture-community/about-culture-community
+2026-12-29T05:31:15.768118+00:00  BLOCKED  https://titleix.college.harvard.edu/resources
+2026-12-29T05:31:15.768118+00:00  ERROR    https://secretary.college.harvard.edu/data/  <urlopen error timed out>
+2026-12-29T05:31:15.768118+00:00  STALE    https://news.google.com/rss/search?q=Harvard%20College&hl=en-US&gl=US&ceid=US:en  (no just-published item; only older items resurfaced)
+2026-12-29T05:31:15.768118+00:00  STALE    https://news.google.com/rss/search?q=Harvard%20Admissions&hl=en-US&gl=US&ceid=US:en  (no just-published item; only older items resurfaced)
+2026-12-29T05:31:15.768118+00:00  STALE    https://news.google.com/rss/search?q=Harvard%20AI&hl=en-US&gl=US&ceid=US:en  (no just-published item; only older items resurfaced)
+2026-12-29T05:37:10.931315+00:00  ERROR    https://www.gse.harvard.edu/ideas/news  Remote end closed connection without response
+2026-12-29T05:37:10.931315+00:00  CHANGED  https://www.courtlistener.com/?q=&type=r&order_by=score%20desc&party_name=Harvard&court=ca1%20mad  by=hugo.chiasson  ch=directmessage  via=DM->hugo.chiasson
+2026-12-29T05:42:17.270560+00:00  ERROR    https://secretary.college.harvard.edu/data/  <urlopen error timed out>
+2026-12-29T05:48:09.462069+00:00  CHANGED  https://www.courtlistener.com/?q=&type=r&order_by=score%20desc&party_name=Harvard&court=ca1%20mad  by=hugo.chiasson  ch=directmessage  via=DM->hugo.chiasson
