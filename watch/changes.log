@@ -123833,3 +123833,21 @@ Call log:
 2026-12-29T22:28:38.935549+00:00  CHANGED  https://news.google.com/rss/search?q=Harvard%20College&hl=en-US&gl=US&ceid=US:en  by=alexa.schmitt  ch=directmessage  via=DM->alexa.schmitt
 2026-12-29T22:28:38.935549+00:00  STALE    https://news.google.com/rss/search?q=Harvard%20Admissions&hl=en-US&gl=US&ceid=US:en  (no just-published item; only older items resurfaced)
 2026-12-29T22:33:53.751167+00:00  FLAPPED  https://www.ed.gov/about/news/press-release
+2026-12-29T23:07:00.216768+00:00  FLAPPED  https://chinaselectcommittee.house.gov/media/press-releases
+2026-12-29T23:12:03.896074+00:00  ERROR    https://gsas.harvard.edu/programs/life-sciences  headless render failed: Page.goto: Timeout 35000ms exceeded.
+Call log:
+  - navigating to "
+2026-12-29T23:12:03.896074+00:00  BLOCKED  https://www.hupd.harvard.edu/campus-hazing-transparency-report
+2026-12-29T23:12:03.896074+00:00  BLOCKED  https://firstyear.college.harvard.edu/about
+2026-12-29T23:17:44.100634+00:00  FLAPPED  https://www.ed.gov/about/news/press-release
+2026-12-29T23:22:51.152993+00:00  STALE    https://news.google.com/rss/search?q=*Raymond%20McGuire*&hl=en-US&gl=US&ceid=US:en  (no just-published item; only older items resurfaced)
+2026-12-29T23:22:51.152993+00:00  STALE    https://news.google.com/rss/search?q=*600%20Atlantic%20Avenue%20Boston*&hl=en-US&gl=US&ceid=US:en  (no just-published item; only older items resurfaced)
+2026-12-29T23:22:51.152993+00:00  STALE    https://news.google.com/rss/search?q=Harvard%20investment&hl=en-US&gl=US&ceid=US:en  (no just-published item; only older items resurfaced)
+2026-12-29T23:22:51.152993+00:00  STALE    https://news.google.com/rss/search?q=harvard%20AND%20vietnam&hl=en-US&gl=US&ceid=US:en  (no just-published item; only older items resurfaced)
+2026-12-29T23:22:51.152993+00:00  BLOCKED  https://www.huit.harvard.edu/ai/tools
+2026-12-29T23:22:51.152993+00:00  BLOCKED  https://www.huit.harvard.edu/ai/guidelines
+2026-12-29T23:22:51.152993+00:00  CHANGED  https://news.google.com/rss/search?q=Harvard%20AI&hl=en-US&gl=US&ceid=US:en  by=alexa.schmitt  ch=directmessage  via=DM->alexa.schmitt
+2026-12-29T23:27:57.017162+00:00  BLOCKED  https://dso.college.harvard.edu/office-culture-community/about-harvard-foundation
+2026-12-29T23:27:57.017162+00:00  ERROR    https://www.justice.gov/news  HTTP Error 404: Not Found
+2026-12-29T23:27:57.017162+00:00  BLOCKED  https://hilt.harvard.edu/2026-conference-resources
+2026-12-29T23:27:57.017162+00:00  BLOCKED  https://finance.harvard.edu/annual-report
