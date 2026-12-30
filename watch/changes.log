@@ -124694,3 +124694,34 @@ Call log:
 2026-12-30T14:17:08.533324+00:00  STALE    https://news.google.com/rss/search?q=Harvard%20College&hl=en-US&gl=US&ceid=US:en  (no just-published item; only older items resurfaced)
 2026-12-30T14:17:08.533324+00:00  STALE    https://news.google.com/rss/search?q=Harvard%20Admissions&hl=en-US&gl=US&ceid=US:en  (no just-published item; only older items resurfaced)
 2026-12-30T14:17:08.533324+00:00  STALE    https://news.google.com/rss/search?q=Harvard%20AI&hl=en-US&gl=US&ceid=US:en  (no just-published item; only older items resurfaced)
+2026-12-30T14:31:42.326494+00:00  BLOCKED  https://dso.college.harvard.edu/office-culture-community/about-harvard-foundation
+2026-12-30T14:31:42.326494+00:00  ERROR    https://gsas.harvard.edu/programs/life-sciences  headless render failed: Page.goto: Timeout 35000ms exceeded.
+Call log:
+  - navigating to "
+2026-12-30T14:31:42.326494+00:00  ERROR    https://www.justice.gov/news  HTTP Error 404: Not Found
+2026-12-30T14:31:42.326494+00:00  BLOCKED  https://hilt.harvard.edu/2026-conference-resources
+2026-12-30T14:31:42.326494+00:00  BLOCKED  https://finance.harvard.edu/annual-report
+2026-12-30T14:37:25.028952+00:00  CHANGED  https://www.courtlistener.com/?q=&type=r&order_by=score%20desc&party_name=Harvard&court=ca1%20mad  by=hugo.chiasson  ch=directmessage  via=DM->hugo.chiasson
+2026-12-30T14:42:29.104707+00:00  ERROR    https://forklightning.substack.com/  headless render failed: Page.goto: Timeout 35000ms exceeded.
+Call log:
+  - navigating to "
+2026-12-30T14:42:29.104707+00:00  ERROR    https://gsas.harvard.edu/programs/life-sciences  headless render failed: Page.goto: Timeout 35000ms exceeded.
+Call log:
+  - navigating to "
+2026-12-30T14:48:43.319194+00:00  CHANGED  https://news.google.com/rss/search?q=harvard&hl=en-US&gl=US&ceid=US:en  by=dhruv.patel  ch=directmessage  via=DM->dhruv.patel
+2026-12-30T14:48:43.319194+00:00  STALE    https://news.google.com/rss/search?q=Harvard%20Management%20Company&hl=en-US&gl=US&ceid=US:en  (no just-published item; only older items resurfaced)
+2026-12-30T14:48:43.319194+00:00  CHANGED  https://news.google.com/rss/search?q=Harvard&hl=en-US&gl=US&ceid=US:en  by=megan.blonigen  ch=directmessage  via=DM->megan.blonigen
+2026-12-30T14:48:43.319194+00:00  STALE    https://news.google.com/rss/search?q=Paul%20Finnegan&hl=en-US&gl=US&ceid=US:en  (no just-published item; only older items resurfaced)
+2026-12-30T14:48:43.319194+00:00  STALE    https://news.google.com/rss/search?q=Joshua%20Friedman&hl=en-US&gl=US&ceid=US:en  (no just-published item; only older items resurfaced)
+2026-12-30T14:48:43.319194+00:00  STALE    https://news.google.com/rss/search?q=*600%20Atlantic%20Avenue%20Boston*&hl=en-US&gl=US&ceid=US:en  (no just-published item; only older items resurfaced)
+2026-12-30T14:48:43.319194+00:00  STALE    https://news.google.com/rss/search?q=marcus%20loveland&hl=en-US&gl=US&ceid=US:en  (no just-published item; only older items resurfaced)
+2026-12-30T14:48:43.319194+00:00  CHANGED  https://www.courtlistener.com/?q=&type=r&order_by=score%20desc&party_name=Harvard&court=ca1%20mad  by=hugo.chiasson  ch=directmessage  via=DM->hugo.chiasson
+2026-12-30T14:48:43.319194+00:00  STALE    https://news.google.com/rss/search?q=harvard%20AND%20salient&hl=en-US&gl=US&ceid=US:en  (no just-published item; only older items resurfaced)
+2026-12-30T14:48:43.319194+00:00  STALE    https://news.google.com/rss/search?q=harvard%20AND%20debate&hl=en-US&gl=US&ceid=US:en  (no just-published item; only older items resurfaced)
+2026-12-30T14:48:43.319194+00:00  STALE    https://news.google.com/rss/search?q=Harvard%20AND%20Salient&hl=en-US&gl=US&ceid=US:en  (no just-published item; only older items resurfaced)
+2026-12-30T14:48:43.319194+00:00  STALE    https://news.google.com/rss/search?q=Harvard%20AND%20Debate&hl=en-US&gl=US&ceid=US:en  (no just-published item; only older items resurfaced)
+2026-12-30T14:48:43.319194+00:00  STALE    https://news.google.com/rss/search?q=harvard%20AND%20vietnam&hl=en-US&gl=US&ceid=US:en  (no just-published item; only older items resurfaced)
+2026-12-30T14:48:43.319194+00:00  STALE    https://news.google.com/rss/search?q=Harvard%20College&hl=en-US&gl=US&ceid=US:en  (no just-published item; only older items resurfaced)
+2026-12-30T14:48:43.319194+00:00  STALE    https://news.google.com/rss/search?q=Harvard%20Admissions&hl=en-US&gl=US&ceid=US:en  (no just-published item; only older items resurfaced)
+2026-12-30T14:48:43.319194+00:00  CHANGED  https://news.google.com/rss/search?q=Harvard%20AI&hl=en-US&gl=US&ceid=US:en  by=alexa.schmitt  ch=directmessage  via=DM->alexa.schmitt
+2026-12-30T14:53:49.356891+00:00  FLAPPED  https://www.ed.gov/about/news/press-release
