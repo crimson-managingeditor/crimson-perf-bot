@@ -124580,3 +124580,29 @@ Call log:
 2026-12-30T11:46:52.199710+00:00  STALE    https://news.google.com/rss/search?q=Harvard%20AND%20Debate&hl=en-US&gl=US&ceid=US:en  (no just-published item; only older items resurfaced)
 2026-12-30T11:46:52.199710+00:00  STALE    https://news.google.com/rss/search?q=Harvard%20College&hl=en-US&gl=US&ceid=US:en  (no just-published item; only older items resurfaced)
 2026-12-30T11:46:52.199710+00:00  STALE    https://news.google.com/rss/search?q=Harvard%20Admissions&hl=en-US&gl=US&ceid=US:en  (no just-published item; only older items resurfaced)
+2026-12-30T12:01:34.964687+00:00  ERROR    https://www.gse.harvard.edu/ideas/news  Remote end closed connection without response
+2026-12-30T12:11:44.166068+00:00  FLAPPED  https://www.ed.gov/about/news/press-release
+2026-12-30T12:11:44.166068+00:00  STALE    https://news.google.com/rss/search?q=*Raymond%20McGuire*&hl=en-US&gl=US&ceid=US:en  (no just-published item; only older items resurfaced)
+2026-12-30T12:11:44.166068+00:00  STALE    https://news.google.com/rss/search?q=Harvard%20investment&hl=en-US&gl=US&ceid=US:en  (no just-published item; only older items resurfaced)
+2026-12-30T12:11:44.166068+00:00  STALE    https://news.google.com/rss/search?q=Harvard%20AI&hl=en-US&gl=US&ceid=US:en  (no just-published item; only older items resurfaced)
+2026-12-30T12:16:50.315655+00:00  FLAPPED  https://news.google.com/rss/search?q=harvard&hl=en-US&gl=US&ceid=US:en
+2026-12-30T12:16:50.315655+00:00  FLAPPED  https://news.google.com/rss/search?q=Harvard&hl=en-US&gl=US&ceid=US:en
+2026-12-30T12:16:50.315655+00:00  FLAPPED  https://news.google.com/rss/search?q=N.P.%20Narvekar&hl=en-US&gl=US&ceid=US:en
+2026-12-30T12:16:50.315655+00:00  STALE    https://news.google.com/rss/search?q=Rick%20Slocum&hl=en-US&gl=US&ceid=US:en  (no just-published item; only older items resurfaced)
+2026-12-30T12:16:50.315655+00:00  STALE    https://news.google.com/rss/search?q=Tricia%20Glynn&hl=en-US&gl=US&ceid=US:en  (no just-published item; only older items resurfaced)
+2026-12-30T12:16:50.315655+00:00  FLAPPED  https://news.google.com/rss/search?q=Patrick%20Healy&hl=en-US&gl=US&ceid=US:en
+2026-12-30T12:16:50.315655+00:00  STALE    https://news.google.com/rss/search?q=*Robert%20Jain*&hl=en-US&gl=US&ceid=US:en  (no just-published item; only older items resurfaced)
+2026-12-30T12:16:50.315655+00:00  FLAPPED  https://news.google.com/rss/search?q=*Mart%C3%ADn%20Escobari*&hl=en-US&gl=US&ceid=US:en
+2026-12-30T12:16:50.315655+00:00  FLAPPED  https://news.google.com/rss/search?q=Paul%20Finnegan&hl=en-US&gl=US&ceid=US:en
+2026-12-30T12:16:50.315655+00:00  FLAPPED  https://news.google.com/rss/search?q=Harvard%20Singapore&hl=en-US&gl=US&ceid=US:en
+2026-12-30T12:16:50.315655+00:00  FLAPPED  https://news.google.com/rss/search?q=marcus%20loveland&hl=en-US&gl=US&ceid=US:en
+2026-12-30T12:16:50.315655+00:00  FLAPPED  https://news.google.com/rss/search?q=harvard%20AND%20student%20organizations&hl=en-US&gl=US&ceid=US:en
+2026-12-30T12:16:50.315655+00:00  FLAPPED  https://news.google.com/rss/search?q=harvard%20AND%20salient&hl=en-US&gl=US&ceid=US:en
+2026-12-30T12:16:50.315655+00:00  FLAPPED  https://news.google.com/rss/search?q=harvard%20AND%20hillel&hl=en-US&gl=US&ceid=US:en
+2026-12-30T12:16:50.315655+00:00  FLAPPED  https://news.google.com/rss/search?q=harvard%20AND%20chabad&hl=en-US&gl=US&ceid=US:en
+2026-12-30T12:16:50.315655+00:00  FLAPPED  https://news.google.com/rss/search?q=harvard%20AND%20debate&hl=en-US&gl=US&ceid=US:en
+2026-12-30T12:16:50.315655+00:00  FLAPPED  https://news.google.com/rss/search?q=Harvard%20AND%20Student%20Organizations&hl=en-US&gl=US&ceid=US:en
+2026-12-30T12:16:50.315655+00:00  FLAPPED  https://news.google.com/rss/search?q=Harvard%20AND%20Republican%20Club&hl=en-US&gl=US&ceid=US:en
+2026-12-30T12:16:50.315655+00:00  FLAPPED  https://news.google.com/rss/search?q=Harvard%20AND%20Debate&hl=en-US&gl=US&ceid=US:en
+2026-12-30T12:16:50.315655+00:00  STALE    https://news.google.com/rss/search?q=Harvard%20College&hl=en-US&gl=US&ceid=US:en  (no just-published item; only older items resurfaced)
+2026-12-30T12:16:50.315655+00:00  STALE    https://news.google.com/rss/search?q=Harvard%20Admissions&hl=en-US&gl=US&ceid=US:en  (no just-published item; only older items resurfaced)
