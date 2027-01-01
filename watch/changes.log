@@ -126881,3 +126881,34 @@ Call log:
 2027-01-01T11:41:03.765190+00:00  ERROR    https://oira.harvard.edu/factbook/fact-book-enrollment/#enr_intl  The read operation timed out
 2027-01-01T11:47:46.494572+00:00  FLAPPED  https://www.ed.gov/about/news/press-release
 2027-01-01T11:52:52.423072+00:00  CHANGED  https://www.courtlistener.com/?q=&type=r&order_by=score%20desc&party_name=Harvard&court=ca1%20mad  by=hugo.chiasson  ch=directmessage  via=DM->hugo.chiasson
+2027-01-01T12:01:08.181128+00:00  ERROR    https://gsas.harvard.edu/programs/life-sciences  HTTP Error 403: Forbidden
+2027-01-01T12:01:08.181128+00:00  STALE    https://news.google.com/rss/search?q=harvard&hl=en-US&gl=US&ceid=US:en  (no just-published item; only older items resurfaced)
+2027-01-01T12:01:08.181128+00:00  STALE    https://news.google.com/rss/search?q=Harvard&hl=en-US&gl=US&ceid=US:en  (no just-published item; only older items resurfaced)
+2027-01-01T12:01:08.181128+00:00  STALE    https://news.google.com/rss/search?q=N.P.%20Narvekar&hl=en-US&gl=US&ceid=US:en  (no just-published item; only older items resurfaced)
+2027-01-01T12:01:08.181128+00:00  STALE    https://news.google.com/rss/search?q=Rick%20Slocum&hl=en-US&gl=US&ceid=US:en  (no just-published item; only older items resurfaced)
+2027-01-01T12:01:08.181128+00:00  FLAPPED  https://news.google.com/rss/search?q=Sanjeev%20Daga&hl=en-US&gl=US&ceid=US:en
+2027-01-01T12:01:08.181128+00:00  STALE    https://news.google.com/rss/search?q=Alan%20Garber&hl=en-US&gl=US&ceid=US:en  (no just-published item; only older items resurfaced)
+2027-01-01T12:01:08.181128+00:00  ERROR    https://news.google.com/rss/search?q=*Eric%20Doppstadt*&hl=en-US&gl=US&ceid=US:en  HTTP Error 429: Too Many Requests
+2027-01-01T12:01:08.181128+00:00  STALE    https://news.google.com/rss/search?q=Paul%20Edgerley&hl=en-US&gl=US&ceid=US:en  (no just-published item; only older items resurfaced)
+2027-01-01T12:01:08.181128+00:00  STALE    https://news.google.com/rss/search?q=Patrick%20Healy&hl=en-US&gl=US&ceid=US:en  (no just-published item; only older items resurfaced)
+2027-01-01T12:01:08.181128+00:00  STALE    https://news.google.com/rss/search?q=*Robert%20Jain*&hl=en-US&gl=US&ceid=US:en  (no just-published item; only older items resurfaced)
+2027-01-01T12:01:08.181128+00:00  FLAPPED  https://news.google.com/rss/search?q=*Mart%C3%ADn%20Escobari*&hl=en-US&gl=US&ceid=US:en
+2027-01-01T12:01:08.181128+00:00  STALE    https://news.google.com/rss/search?q=*Raymond%20McGuire*&hl=en-US&gl=US&ceid=US:en  (no just-published item; only older items resurfaced)
+2027-01-01T12:01:08.181128+00:00  ERROR    https://news.google.com/rss/search?q=Joshua%20Friedman&hl=en-US&gl=US&ceid=US:en  HTTP Error 429: Too Many Requests
+2027-01-01T12:01:08.181128+00:00  FLAPPED  https://news.google.com/rss/search?q=Harvard%20investment&hl=en-US&gl=US&ceid=US:en
+2027-01-01T12:01:08.181128+00:00  STALE    https://news.google.com/rss/search?q=HMC%20San%20Francisco&hl=en-US&gl=US&ceid=US:en  (no just-published item; only older items resurfaced)
+2027-01-01T12:01:08.181128+00:00  STALE    https://news.google.com/rss/search?q=harvard%20AND%20student%20organizations&hl=en-US&gl=US&ceid=US:en  (no just-published item; only older items resurfaced)
+2027-01-01T12:01:08.181128+00:00  STALE    https://news.google.com/rss/search?q=harvard%20AND%20hazing&hl=en-US&gl=US&ceid=US:en  (no just-published item; only older items resurfaced)
+2027-01-01T12:01:08.181128+00:00  ERROR    https://news.google.com/rss/search?q=harvard%20AND%20chabad&hl=en-US&gl=US&ceid=US:en  HTTP Error 429: Too Many Requests
+2027-01-01T12:01:08.181128+00:00  STALE    https://news.google.com/rss/search?q=harvard%20AND%20debate&hl=en-US&gl=US&ceid=US:en  (no just-published item; only older items resurfaced)
+2027-01-01T12:01:08.181128+00:00  STALE    https://news.google.com/rss/search?q=Harvard%20AND%20Student%20Organizations&hl=en-US&gl=US&ceid=US:en  (no just-published item; only older items resurfaced)
+2027-01-01T12:01:08.181128+00:00  STALE    https://news.google.com/rss/search?q=Harvard%20AND%20Republican%20Club&hl=en-US&gl=US&ceid=US:en  (no just-published item; only older items resurfaced)
+2027-01-01T12:01:08.181128+00:00  FLAPPED  https://news.google.com/rss/search?q=Harvard%20AND%20Debate&hl=en-US&gl=US&ceid=US:en
+2027-01-01T12:01:08.181128+00:00  STALE    https://news.google.com/rss/search?q=Harvard%20College&hl=en-US&gl=US&ceid=US:en  (no just-published item; only older items resurfaced)
+2027-01-01T12:01:08.181128+00:00  STALE    https://news.google.com/rss/search?q=Harvard%20Admissions&hl=en-US&gl=US&ceid=US:en  (no just-published item; only older items resurfaced)
+2027-01-01T12:01:08.181128+00:00  STALE    https://news.google.com/rss/search?q=Harvard%20AI&hl=en-US&gl=US&ceid=US:en  (no just-published item; only older items resurfaced)
+2027-01-01T12:11:48.128354+00:00  ERROR    https://gsas.harvard.edu/programs/life-sciences  headless render failed: Page.goto: Timeout 35000ms exceeded.
+Call log:
+  - navigating to "
+2027-01-01T12:17:30.300545+00:00  ERROR    https://www.gse.harvard.edu/ideas/news  Remote end closed connection without response
+2027-01-01T12:27:39.166133+00:00  FLAPPED  https://www.ed.gov/about/news/press-release
