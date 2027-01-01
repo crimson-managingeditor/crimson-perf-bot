@@ -127261,3 +127261,12 @@ Call log:
 2027-01-01T20:45:24.411876+00:00  STALE    https://news.google.com/rss/search?q=Harvard%20College&hl=en-US&gl=US&ceid=US:en  (no just-published item; only older items resurfaced)
 2027-01-01T20:45:24.411876+00:00  STALE    https://news.google.com/rss/search?q=Harvard%20AI&hl=en-US&gl=US&ceid=US:en  (no just-published item; only older items resurfaced)
 2027-01-01T20:50:34.362751+00:00  CHANGED  https://www.courtlistener.com/?q=&type=r&order_by=score%20desc&party_name=Harvard&court=ca1%20mad  by=hugo.chiasson  ch=directmessage  via=DM->hugo.chiasson
+2027-01-01T21:17:24.143194+00:00  ERROR    https://gsas.harvard.edu/programs/life-sciences  headless render failed: Page.goto: Timeout 35000ms exceeded.
+Call log:
+  - navigating to "
+2027-01-01T21:23:00.438327+00:00  FLAPPED  https://www.ed.gov/about/news/press-release
+2027-01-01T21:23:00.438327+00:00  CHANGED  https://www.courtlistener.com/?q=&type=r&order_by=score%20desc&party_name=Harvard&court=ca1%20mad  by=hugo.chiasson  ch=directmessage  via=DM->hugo.chiasson
+2027-01-01T21:38:12.694590+00:00  BLOCKED  https://trademark.harvard.edu/page-type/policies
+2027-01-01T21:38:12.694590+00:00  BLOCKED  https://dso.college.harvard.edu/student-organizations
+2027-01-01T21:38:12.694590+00:00  BLOCKED  https://dso.college.harvard.edu/opportunities-students
+2027-01-01T21:38:12.694590+00:00  BLOCKED  https://dso.college.harvard.edu/professional-positions
