@@ -127634,3 +127634,32 @@ Call log:
 2027-01-02T03:52:29.414422+00:00  STALE    https://news.google.com/rss/search?q=Harvard%20Admissions&hl=en-US&gl=US&ceid=US:en  (no just-published item; only older items resurfaced)
 2027-01-02T03:52:29.414422+00:00  STALE    https://news.google.com/rss/search?q=Harvard%20AI&hl=en-US&gl=US&ceid=US:en  (no just-published item; only older items resurfaced)
 2027-01-02T03:57:33.244789+00:00  CHANGED  https://www.courtlistener.com/?q=&type=r&order_by=score%20desc&party_name=Harvard&court=ca1%20mad  by=hugo.chiasson  ch=directmessage  via=DM->hugo.chiasson
+2027-01-02T04:01:29.605180+00:00  STALE    https://news.google.com/rss/search?q=harvard&hl=en-US&gl=US&ceid=US:en  (no just-published item; only older items resurfaced)
+2027-01-02T04:01:29.605180+00:00  STALE    https://news.google.com/rss/search?q=*Ritu%20Kalra*&hl=en-US&gl=US&ceid=US:en  (no just-published item; only older items resurfaced)
+2027-01-02T04:01:29.605180+00:00  FLAPPED  https://news.google.com/rss/search?q=Harvard%20investment&hl=en-US&gl=US&ceid=US:en
+2027-01-02T04:01:29.605180+00:00  STALE    https://news.google.com/rss/search?q=harvard%20AND%20salient&hl=en-US&gl=US&ceid=US:en  (no just-published item; only older items resurfaced)
+2027-01-02T04:01:29.605180+00:00  STALE    https://news.google.com/rss/search?q=Harvard%20College&hl=en-US&gl=US&ceid=US:en  (no just-published item; only older items resurfaced)
+2027-01-02T04:11:46.319751+00:00  CHANGED  https://www.courtlistener.com/?q=&type=r&order_by=score%20desc&party_name=Harvard&court=ca1%20mad  by=hugo.chiasson  ch=directmessage  via=DM->hugo.chiasson
+2027-01-02T04:11:46.319751+00:00  BASELINE https://harvardjewishalumni.org/news/  ch=directmessage
+2027-01-02T04:16:51.504452+00:00  ERROR    https://www.gse.harvard.edu/ideas/news  Remote end closed connection without response
+2027-01-02T04:21:54.934786+00:00  FLAPPED  https://www.ed.gov/about/news/press-release
+2027-01-02T04:21:54.934786+00:00  STALE    https://news.google.com/rss/search?q=Harvard&hl=en-US&gl=US&ceid=US:en  (no just-published item; only older items resurfaced)
+2027-01-02T04:21:54.934786+00:00  STALE    https://news.google.com/rss/search?q=Rick%20Slocum&hl=en-US&gl=US&ceid=US:en  (no just-published item; only older items resurfaced)
+2027-01-02T04:21:54.934786+00:00  STALE    https://news.google.com/rss/search?q=Sanjeev%20Daga&hl=en-US&gl=US&ceid=US:en  (no just-published item; only older items resurfaced)
+2027-01-02T04:21:54.934786+00:00  STALE    https://news.google.com/rss/search?q=Alan%20Garber&hl=en-US&gl=US&ceid=US:en  (no just-published item; only older items resurfaced)
+2027-01-02T04:21:54.934786+00:00  STALE    https://news.google.com/rss/search?q=Tricia%20Glynn&hl=en-US&gl=US&ceid=US:en  (no just-published item; only older items resurfaced)
+2027-01-02T04:21:54.934786+00:00  STALE    https://news.google.com/rss/search?q=Paul%20Edgerley&hl=en-US&gl=US&ceid=US:en  (no just-published item; only older items resurfaced)
+2027-01-02T04:21:54.934786+00:00  STALE    https://news.google.com/rss/search?q=Patrick%20Healy&hl=en-US&gl=US&ceid=US:en  (no just-published item; only older items resurfaced)
+2027-01-02T04:21:54.934786+00:00  STALE    https://news.google.com/rss/search?q=Mary%20Erdoes&hl=en-US&gl=US&ceid=US:en  (no just-published item; only older items resurfaced)
+2027-01-02T04:21:54.934786+00:00  STALE    https://news.google.com/rss/search?q=*Robert%20Jain*&hl=en-US&gl=US&ceid=US:en  (no just-published item; only older items resurfaced)
+2027-01-02T04:21:54.934786+00:00  STALE    https://news.google.com/rss/search?q=*Raymond%20McGuire*&hl=en-US&gl=US&ceid=US:en  (no just-published item; only older items resurfaced)
+2027-01-02T04:21:54.934786+00:00  STALE    https://news.google.com/rss/search?q=Joshua%20Friedman&hl=en-US&gl=US&ceid=US:en  (no just-published item; only older items resurfaced)
+2027-01-02T04:21:54.934786+00:00  STALE    https://news.google.com/rss/search?q=marcus%20loveland&hl=en-US&gl=US&ceid=US:en  (no just-published item; only older items resurfaced)
+2027-01-02T04:21:54.934786+00:00  STALE    https://news.google.com/rss/search?q=harvard%20AND%20student%20organizations&hl=en-US&gl=US&ceid=US:en  (no just-published item; only older items resurfaced)
+2027-01-02T04:21:54.934786+00:00  STALE    https://news.google.com/rss/search?q=harvard%20AND%20hazing&hl=en-US&gl=US&ceid=US:en  (no just-published item; only older items resurfaced)
+2027-01-02T04:21:54.934786+00:00  STALE    https://news.google.com/rss/search?q=harvard%20AND%20hillel&hl=en-US&gl=US&ceid=US:en  (no just-published item; only older items resurfaced)
+2027-01-02T04:21:54.934786+00:00  STALE    https://news.google.com/rss/search?q=harvard%20AND%20chabad&hl=en-US&gl=US&ceid=US:en  (no just-published item; only older items resurfaced)
+2027-01-02T04:21:54.934786+00:00  STALE    https://news.google.com/rss/search?q=harvard%20AND%20debate&hl=en-US&gl=US&ceid=US:en  (no just-published item; only older items resurfaced)
+2027-01-02T04:21:54.934786+00:00  STALE    https://news.google.com/rss/search?q=harvard%20AND%20vietnam&hl=en-US&gl=US&ceid=US:en  (no just-published item; only older items resurfaced)
+2027-01-02T04:21:54.934786+00:00  STALE    https://news.google.com/rss/search?q=Harvard%20Admissions&hl=en-US&gl=US&ceid=US:en  (no just-published item; only older items resurfaced)
+2027-01-02T04:21:54.934786+00:00  STALE    https://news.google.com/rss/search?q=Harvard%20AI&hl=en-US&gl=US&ceid=US:en  (no just-published item; only older items resurfaced)
