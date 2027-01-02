@@ -1101,5 +1101,13 @@
     "added_by": "alexa.schmitt",
     "added_by_id": "U0ADME2L7HB",
     "interval": 60
+  },
+  {
+    "url": "https://www.courtlistener.com/docket/68072694/president-and-fellows-of-harvard-college-v-marsh-usa-inc/?filed_after=&filed_before=&entry_gte=&entry_lte=&order_by=desc",
+    "channel": "D0ADUS7DQVA",
+    "channel_name": "directmessage",
+    "added_by": "megan.blonigen",
+    "added_by_id": "U0AD9QLRK0F",
+    "interval": 30
   }
 ]
